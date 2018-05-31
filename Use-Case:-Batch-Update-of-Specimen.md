@@ -1,0 +1,1 @@
+# Batch Update Specimen records by using Export&Import

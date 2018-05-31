@@ -1,1 +1,0 @@
-# Update records by using Export Specimen
