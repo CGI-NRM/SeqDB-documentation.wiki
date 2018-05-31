@@ -1,4 +1,4 @@
-# Introduction : Center for Genetic Identification (CGI)
+# Center for Genetic Identification (CGI)
 
 ## About CGI
 http://www.nrm.se/en/forskningochsamlingar/centrumforgenetiskidentifiering.18738.html
