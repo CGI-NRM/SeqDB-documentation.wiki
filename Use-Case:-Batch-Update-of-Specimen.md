@@ -24,4 +24,4 @@ Batch Update of Specimen records by using Export&Import
 5. Step 2 : Choose the Group that is yours.
 6. Step 3 : Choose your file and press the 'Submit'-button
 7. If the update is successful you should get the response 'xx records imported successfully'
-
+8. [Verify your import](https://github.com/CGI-NRM/SeqDB-documentation/wiki/Use-Case:-The-CGI-Workflow#verify-the-import) 
