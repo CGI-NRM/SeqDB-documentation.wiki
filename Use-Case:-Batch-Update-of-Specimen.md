@@ -23,4 +23,5 @@ Batch Update of Specimen records by using Export&Import
 4. Step 1 : Choose 'Specimen' and **check** the 'Bulk Edit'
 5. Step 2 : Choose the Group that is yours.
 6. Step 3 : Choose your file and press the 'Submit'-button
+7. If the update is successful you should get the response 'xx records imported successfully'
 
