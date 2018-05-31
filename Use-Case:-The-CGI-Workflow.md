@@ -1,6 +1,6 @@
 # How to import the excel-sheet,step-by-step 
 
-## presumption 
+## presumption
 you have scanned a rack with 96 viles.
 
 ## Before importing the Excel-sheet to SeqDB
