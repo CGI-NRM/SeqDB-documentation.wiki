@@ -1,4 +1,4 @@
-# How to import the excel-sheet, a step-by-step guideance
+# How to import the excel-sheet,step-by-step 
 
 ## presumption 
 you have scanned a rack with 96 viles.
