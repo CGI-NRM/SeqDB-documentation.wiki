@@ -1,4 +1,4 @@
-# This document focuses on workflows importing metadata to the SeqDB-system
+# Guides on how to import metadata
 
 - **[[Introduction]]** An Introduction
 - **[[Use Case: The CGI Workflow]]** - Workflow for CGI
