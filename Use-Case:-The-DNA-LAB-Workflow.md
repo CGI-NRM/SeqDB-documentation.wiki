@@ -19,8 +19,8 @@
 2. In the header, select 'Account' (a drop-down menu), select 'View Groups'
 3. Press the ‘Add New Group’-button
    - Check the 'sample'-file, what is the 'Collection Code Group'?
-   - Fill in the 'Group Name' with the 'Collection Code Group',check all the 'Default Rights'
-   - Press the 'Save'-button
+   - Fill in the 'Group Name' with the 'Collection Code Group',**check** all the 'Default Rights'
+   - Press the 'Save'-button (If OK, you should see the info ‘Group has been added successfully’)
 
 
 ### 
