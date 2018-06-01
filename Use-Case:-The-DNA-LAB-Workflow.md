@@ -48,9 +48,24 @@
 
 ### Import the Sample Excel-Spreadsheet
 **Pre-Requirements:** 
-1. Check if Check if the  'container type' = '96 Well 12x8 Plate' is created or not.
+1. Check if Check if the  '**container type**' = '96 Well 12x8 Plate' is created or not.
    - Landing Page → Import/'Spreadsheet Import Page'
    - Storage / 'Storage Container Types'
 2. If the container does not exist then 
    - click button : 'Add New Container Type'
    - Create container type with the following values: 'Container Type Name' = '96 Well 12x8 Plate', 'Container Type' = 'Plate', 'Number of Columns' = 12, 'Number of Rows' = 8 
+
+1. Add a container with the correct name (name should be the same as 'rack-id')
+   - Landing Page → Import/'Spreadsheet Import Page'
+   - Storage / 'Storage Containers'
+2. Press the 'Add New Container'-Button
+   - find the 'Container Name' in your Sample Excel file, use this number
+   - Group options: choose the approriate group in the dropdown-menu
+   - **Default-values:** No Need to change the radiobuttons (column / row)
+   - Select a Container Type :  ‘96 Well 12x8 Plate’ in the dropdown-menu
+   - **NOT-USED-NOW**: Drop down for 'select container type' ( should be the 'Freezer) + 3 fields ( Compartment/Shelf Number and Rack Number)
+    - Press the 'Save'-Button
+      - If OK , You should see the ‘info’ at the top → ’Container has been added successfully.’
+
+
+
