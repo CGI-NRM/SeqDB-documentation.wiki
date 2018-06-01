@@ -46,4 +46,11 @@
    - xxx
    - yyy
 
-### Import the Specimen Excel-Spreadsheet
+### Import the Sample Excel-Spreadsheet
+**Pre-Requirements:** 
+1. Check if Check if the  'container type' = '96 Well 12x8 Plate' is created or not.
+   - Landing Page → Import/'Spreadsheet Import Page'
+   - Storage / 'Storage Container Types'
+2. If the container does not exist then 
+   - click button : 'Add New Container Type'
+   - Create container type with the following values: 'Container Type Name' = '96 Well 12x8 Plate', 'Container Type' = 'Plate', 'Number of Columns' = 12, 'Number of Rows' = 8 
