@@ -46,8 +46,8 @@
    - xxx
    - yyy
 
-### Import the Sample Excel-Spreadsheet
-**Pre-Requirements:** 
+### Pre-Requirements:  Import the Sample Excel-Spreadsheet
+
 1. Check if Check if the  '**container type**' = '96 Well 12x8 Plate' is created or not.
    - Landing Page → Import/'Spreadsheet Import Page'
    - Storage / 'Storage Container Types'
@@ -67,5 +67,5 @@
     - Press the 'Save'-Button
       - If OK , You should see the ‘info’ at the top → ’Container has been added successfully.’
 
-
+### Import the Sample Excel-Spreadsheet
 
