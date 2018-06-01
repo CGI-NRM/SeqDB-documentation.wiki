@@ -14,3 +14,13 @@
 2. If you do not have the 'Specimen Collection' present, then create the 'Specimen Collection'
    - this 'Specimen Collection' should reference the 'Specimen Collection' in the sample- and specimen-file  
 
+### Create a Group
+1. Log in to  the SeqDB application
+2. In the header, select 'Account' (a drop-down menu), select 'View Groups'
+3. Press the ‘Add New Group’-button
+   - Check the 'sample'-file, what is the 'Collection Code Group'?
+   - Fill in the 'Group Name' with the 'Collection Code Group',check all the 'Default Rights'
+   - Press the 'Save'-button
+
+
+### 
