@@ -22,5 +22,6 @@
    - Fill in the 'Group Name' with the 'Collection Code Group',**check** all the 'Default Rights'
    - Press the 'Save'-button (If OK, you should see the info ‘Group has been added successfully’)
 
+### Add new 'Specimen Collection'
 
 ### 
