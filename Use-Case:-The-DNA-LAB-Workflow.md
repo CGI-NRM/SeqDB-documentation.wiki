@@ -30,3 +30,17 @@
    - Fill in the 'Collection Code', the 'Collection Code' should match the column 'Collection Code' in the sample-file
    - **Not mandatory:** Fill in the rest of the fields
    - Press the 'Save'-button (If OK, you should see the info 'Specimen Collection has been added successfully.')
+
+
+## Importing the 2 Excel-sheets to SeqDB
+
+### Import the Specimen Spreadsheet
+1. Log in to  the SeqDB application
+2. Landing Page → Import/'Spreadsheet Import Page'
+3. Step 1 - Step 3
+   - Step 1: 'Select the Importer': **Specimen** (**Do not** check the 'Bulk Edit' checkbox)
+   - Step 2: 'Select Group': Choose the appropriate group ( see the column xxx in the yyy-file)
+   - Step 3: 'Choose file': Choose your 'Specimen Excel File'
+     - If OK , You should see the ‘info’ at the top → 'xx records imported successfully'
+
+
