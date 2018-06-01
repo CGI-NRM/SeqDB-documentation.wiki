@@ -34,13 +34,16 @@
 
 ## Importing the 2 Excel-sheets to SeqDB
 
-### Import the Specimen Spreadsheet
+### Import the Specimen Excel-Spreadsheet
 1. Log in to  the SeqDB application
 2. Landing Page → Import/'Spreadsheet Import Page'
-3. Step 1 - Step 3
+3. **Follow Step 1, Step 2 and  Step 3**
    - Step 1: 'Select the Importer': **Specimen** (**Do not** check the 'Bulk Edit' checkbox)
    - Step 2: 'Select Group': Choose the appropriate group ( see the column xxx in the yyy-file)
    - Step 3: 'Choose file': Choose your 'Specimen Excel File'
      - If OK , You should see the ‘info’ at the top → 'xx records imported successfully'
+4. Verify the import
+   - xxx
+   - yyy
 
-
+### Import the Specimen Excel-Spreadsheet
