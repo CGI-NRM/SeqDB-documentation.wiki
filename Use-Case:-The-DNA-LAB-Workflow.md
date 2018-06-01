@@ -25,7 +25,7 @@
 ### Add a 'Specimen Collection'
 1. Log in to  the SeqDB application
 2. Landing Page → Collections/'Specimen Collections'
-3. Press the 'Add New Specimen Collection'-button --> new Page 'Specimen Collection Details'
+3. Press the 'Add New Specimen Collection'-button -> new page 'Specimen Collection Details'
    - Choose the appropriate 'Group Options' from the dropdown list
    - Fill in the 'Collection Code', the 'Collection Code' should match the column 'Collection Code' in your sample-file
    - **Not mandatory:** Fill in the rest of the fields
