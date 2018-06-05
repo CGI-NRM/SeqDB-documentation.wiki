@@ -1,8 +1,10 @@
-# How to import the excel-sheet,step-by-step 
+# How to import the excel-sheet, step-by-step 
 
 ## Presumption
-* You have scanned a rack with 96 viles, every rack has a unique rack-id
+* You have scanned a rack with 96 vials, every rack has a unique rack-id
 * The scanner will produce a csv-file
+* The csv-file should be merged with sample data and meta-data from rovbase
+  (a web-app to automate is currently being developed)
 
 
 ## Before importing the Excel-sheet to SeqDB
@@ -37,8 +39,8 @@ Do the following 3 checks ; Collections, Genotypes and Storage
 1. Landing Page → Storage / ’Storage Containers’
 2. Click in the table on the record that is your 'Container Name'
 3. New page opens : you should see a matrix ([A-H] - [1-12])
-4. The id for each cell/vile is your persistent ID (NRM-CGI-<nr>A)
-5. Click on a random cell/vile 
+4. The id for each cell/vial is your persistent ID (NRM-CGI-<nr>A)
+5. Click on a random cell/vial 
 6. New page opens : 'Sample Details'
 7. Check if all your details are present.
 
