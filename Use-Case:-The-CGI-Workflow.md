@@ -3,8 +3,7 @@
 ## Presumption
 * You have scanned a rack with 96 vials, every rack has a unique rack-id
 * The scanner will produce a csv-file
-* The csv-file should be merged with sample data and meta-data from rovbase
-  (a web-app to automate is currently being developed)
+* The csv-file should be merged with sample data and meta-data from rovbase (a web-app to automate this step is currently being developed)
 
 
 ## Before importing the Excel-sheet to SeqDB
