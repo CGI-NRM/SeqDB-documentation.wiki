@@ -1,1 +1,1 @@
-contact CGI : cgi[@]nrm.se
+email-address to cgi : cgi[@]nrm.se
