@@ -1,6 +1,7 @@
 # Guides on how to import metadata
 
 - **[[Introduction]]** An Introduction
+- **[[Use Case: The Tracxer Scanner workflow]] Tracxer-Scanner
 - **[[Use Case: The CGI Workflow]]** - Workflow for CGI
 - **[[Use Case: The DNA-LAB Workflow]]** - Workflow for the DNA-LAB
 - **[[Use Case: Batch Update of Specimen]]** Batch Update of Specimens
