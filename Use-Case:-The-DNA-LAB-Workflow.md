@@ -39,7 +39,7 @@
 2. Landing Page → Import/'Spreadsheet Import Page'
 3. **Follow Step 1, Step 2 and  Step 3**
    - Step 1: 'Select the Importer': **Specimen** (**Do not** check the 'Bulk Edit' checkbox)
-   - Step 2: 'Select Group': Choose the appropriate group ( see the column xxx in the yyy-file)
+   - Step 2: 'Select Group': Choose the appropriate group ( that you created earlier .... - 20180731.R&I)
    - Step 3: 'Choose file': Choose your 'Specimen Excel File'
      - If OK , You should see the ‘info’ at the top → 'xx records imported successfully'
 4. Verify the import
