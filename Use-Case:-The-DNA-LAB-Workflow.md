@@ -16,6 +16,7 @@
 * The "Sample file" tab and the  "Specimen file" tab are copied onto new excel documents 'as values' for importing to SeqDB
 * The format of Column "E" in the new sample file (extraction date) may need to beadjusted to "Date yyyy-mm-dd"
 
+### Additional preparation in SeqDB
 1. If you do not have a 'group' in SeqDB, then create a new group. Example: "NRM-DNA" is the group for the permanent DNA archive collection.
    - this group should reference the group in the sample- and specimen-file 
 2. If you do not have the 'Specimen Collection' present, then create the 'Specimen Collection'. Example: RODESP is the collection identifier for Rodrigo Esparza-Salas' DNA collection.
