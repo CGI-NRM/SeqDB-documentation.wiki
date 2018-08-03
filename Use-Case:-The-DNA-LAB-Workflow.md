@@ -12,7 +12,7 @@
 
 ### Using the Excel template (NRM-DNA file builder)
 * DNA extract information is typed/copied into the "Extract information" tab, in row order: A01, A02... H11, H12
-* Container number, tube position and tube ID number are pasted into the "Scanenr data" tab
+* Container number, tube position and tube ID number are pasted into the "Scanner data" tab
 * The "Sample file" tab and the  "Specimen file" tab are copied onto new excel documents 'as values' for importing to SeqDB
 * The format of Column "E" in the new sample file (extraction date) may need to beadjusted to "Date yyyy-mm-dd"
 
