@@ -3,15 +3,16 @@
 2. 'specimen'-file
 
 ## Presumption
-* You have scanned a rack with 96 viles, every rack has a unique rack-id
+* You have scanned a rack with 96 vials, every rack has a unique rack-id and every vial in the rack has an individual ID.
 * The scanner will produce a csv-file
 
 ## Before importing the Excel-sheets to SeqDB
 * You need to have the rack-id of your rack (scanner)
+* An excel template can be used to generate the "sample" and "specimen" files for import using DNA extract information and their respective rack and vial identifiers from the scanner csv-file
 
-1. If you do not have a 'group' in SeqDB, then create a new group
+1. If you do not have a 'group' in SeqDB, then create a new group. Example: "NRM-DNA" is the group for the permanent DNA archive collection.
    - this group should reference the group in the sample- and specimen-file 
-2. If you do not have the 'Specimen Collection' present, then create the 'Specimen Collection'
+2. If you do not have the 'Specimen Collection' present, then create the 'Specimen Collection'. Example: RODESP is the collection identifier for Rodrigo Esparza-Salas' DNA collection.
    - this 'Specimen Collection' should reference the 'Specimen Collection' in the sample- and specimen-file  
 
 ### Create a Group
@@ -39,7 +40,7 @@
 2. Landing Page → Import/'Spreadsheet Import Page'
 3. **Follow Step 1, Step 2 and  Step 3**
    - Step 1: 'Select the Importer': **Specimen** (**Do not** check the 'Bulk Edit' checkbox)
-   - Step 2: 'Select Group': Choose the appropriate group ( that you created earlier .... - 20180731.R&I)
+   - Step 2: 'Select Group': Choose the appropriate group ( that you created earlier. e.g. RODESP)
    - Step 3: 'Choose file': Choose your 'Specimen Excel File'
      - If OK , You should see the ‘info’ at the top → 'xx records imported successfully'
 4. Verify the import
