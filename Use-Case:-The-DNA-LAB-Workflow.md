@@ -14,7 +14,7 @@
 * DNA extract information is typed/copied into the "Extract information" tab, in row order: A01, A02... H11, H12
 * Container number, tube position and tube ID number are pasted into the "Scanner data" tab
 * The "Sample file" tab and the  "Specimen file" tab are copied onto new excel documents 'as values' for importing to SeqDB
-* The format of Column "E" in the new sample file (extraction date) may need to beadjusted to "Date yyyy-mm-dd"
+* The format of Column "E" in the new sample file (extraction date) may need to be adjusted to "Date yyyy-mm-dd"
 
 ### Additional preparation in SeqDB
 1. If you do not have a 'group' in SeqDB, then create a new group. Example: "NRM-DNA" is the group for the permanent DNA archive collection.
