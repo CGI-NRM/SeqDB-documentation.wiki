@@ -8,9 +8,10 @@ http://www.nrm.se/en/forskningochsamlingar/centrumforgenetiskidentifiering.18738
 * Thomas Källman
 
 ## Excel-file
-This document describes the use-case for CGI (metadata + Genotypes + coordinates) when importing to SeqDB.
-Using one Excel-file when importing data (using a specific template) 
-* metadata from rovbase.no
-* position in the rack from the scanner
-* Genotypes
+This document describes the use-case for CGI (metadata + Genotypes + micronic-scanner) when importing to SeqDB.
+Using a single Excel-file when importing data (using a specific template) 
+* Metadata (from rovbase.no)
+* Genotypes (from the geneious-software)
+* position in the rack from the scanner (micronic-scanner)
+
 .
