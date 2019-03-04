@@ -11,7 +11,9 @@ Batch Update of Specimen records by using Export&Import
 * Filename is 'Specimen_Bulk_Edit_XSSF.xlsx'
 * Result from 1. to 5. is an excel-file with all your specimen records
 * This is a fixed template
-* **Observe**: The Genotypes and the Coordinates are not in this file.
+
+### OBS, CGI
+The Genotypes and the Coordinates are not in this file.
 
 ## Edit the Excel-file
 * This is a template, You cannot add new columns - update existing content or add new content.
