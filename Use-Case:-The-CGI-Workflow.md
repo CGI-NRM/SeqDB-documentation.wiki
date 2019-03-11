@@ -1,7 +1,7 @@
 # How to import the excel-sheet, step-by-step 
 
 ## Presumption
-* You have scanned a rack with 96 vials, every rack has a unique rack-id
+* You have scanned a rack with 96 viles, every rack has a unique rack-id
 * The scanner will produce a csv-file
 * The csv-file should be merged with sample data and meta-data from rovbase (a web-app to automate this step is currently being developed)
 
