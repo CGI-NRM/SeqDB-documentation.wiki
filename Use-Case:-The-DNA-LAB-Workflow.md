@@ -1,6 +1,8 @@
 # How to import the excel-sheets (2 sheets)
-1. 'sample'-file
-2. 'specimen'-file
+1. 'specimen'-file
+2. 'sample'-file
+
+The files should be imported in that order; First the specimen-file and then the sample-file
 
 ## Presumption
 * You have scanned a rack with 96 vials, every rack has a unique rack-id and every vial in the rack has an individual ID.
