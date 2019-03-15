@@ -39,6 +39,8 @@
    - **Not mandatory:** Fill in the rest of the fields
    - Press the 'Save'-button (If OK, you should see the info 'Specimen Collection has been added successfully.')
 
+### Don't forget to insert a 'storage container'
+-fyll i senare enligt notering.
 
 ## Importing the 2 Excel-sheets to SeqDB
 
