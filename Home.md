@@ -7,4 +7,6 @@
 - **[[Use Case: Batch Update of Specimen]]** Batch Update of Specimens
 - **[[To Admin Users, Accounts and Groups]]** Admin, 'Users, Accounts and Groups'
 
+- **[[Changing password for user.]]** Password
+
 
