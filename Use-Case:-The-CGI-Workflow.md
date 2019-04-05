@@ -2,7 +2,7 @@
 
 ## Presumption
 * You have scanned a rack with 96 viles, every rack has a unique rack-id
-* The scanner will produce a csv-file
+* The scanner will produce [csv-file](micronic-scanner/NRM-DNA2_0001_3000142732_20180608.csv)
 * The csv-file should be merged with sample data and meta-data from rovbase (a web-app to automate this step is currently being developed)
 
 
