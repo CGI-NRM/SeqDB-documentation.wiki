@@ -1,9 +1,8 @@
 Since version 3.28.1 the following applies
 
 # Specimen 
-## OBS -> second row in the template  must be empty
+**OBS -> second row in the template  must be empty** <p>
 First row is a header <p>
-Second row must be empty (bug?) <p>
 
 1. Collection Code *
 1. Specimen Identifier *
@@ -103,7 +102,8 @@ Second row must be empty (bug?) <p>
 1. Last Modified
 
 # Sample
-First row is a header
+**OBS ->'position' removed, instead 'Well Row' and 'Well Column' ** <p>
+First row is a header <p>
 
 1. Collection Code
 1. Specimen Source Type
