@@ -102,7 +102,6 @@ First row is a header <p>
 1. Last Modified
 
 # Sample
-**OBS ->'position' removed, instead 'Well Row' and 'Well Column' ** <p>
 First row is a header <p>
 
 1. Collection Code
