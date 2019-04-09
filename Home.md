@@ -1,4 +1,4 @@
-# Guides on how to import metadata
+# Guides
 
 ## CGI
 - **[[An Introduction to CGI]]**
