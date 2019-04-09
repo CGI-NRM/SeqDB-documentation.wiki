@@ -1,8 +1,9 @@
 # Guides on how to import metadata
 
-- **[[Introduction to CGI]]** An Introduction
+- **[[An Introduction to CGI]]**
 - **[[Use Case: The Tracxer Scanner workflow]]** Short user guide for the Tracxer-Scanner
 - **[[Use Case: The CGI Workflow]]** - Workflow for CGI
+- **[[An Introduction to DNA-LAB]]**
 - **[[Use Case: The DNA-LAB Workflow]]** - Workflow for the DNA-LAB
 - **[[Use Case: Batch Update of Specimen]]** Batch Update of Specimens
 - **[[To Admin Users, Accounts and Groups]]** Admin, 'Users, Accounts and Groups'
