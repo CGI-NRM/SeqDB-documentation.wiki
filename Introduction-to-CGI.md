@@ -12,6 +12,7 @@ This document describes the use-case for CGI (metadata + Genotypes + micronic-sc
 Using a single Excel-file when importing data (using a specific template) 
 * Metadata (from rovbase.no)
 * Genotypes (from the geneious-software)
-* position in the rack from the scanner (micronic-scanner)
+* Position in the rack from the scanner (micronic-scanner, 96 well rack)
 
+In Seqdb (version 3.28.1) The importer is called 'NRM Genotype'
 .
