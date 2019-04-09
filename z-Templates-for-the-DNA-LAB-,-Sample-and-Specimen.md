@@ -1,6 +1,7 @@
 Since version 3.28.1 the following applies
 
-# Specimen (second row must be empty)
+# Specimen 
+## OBS -> second row in the template  must be empty
 First row is a header <p>
 Second row must be empty (bug?) <p>
 
