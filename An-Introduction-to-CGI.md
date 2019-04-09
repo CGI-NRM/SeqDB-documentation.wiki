@@ -14,5 +14,7 @@ Using a single Excel-file when importing data (using a specific template)
 * Genotypes (from the geneious-software)
 * Position in the rack from the scanner (micronic-scanner, 96 well rack)
 
+Template is stored here : https://github.com/CGI-NRM/SeqDB-documentation/tree/master/sample-files/cgi 
+
 In Seqdb (version 3.28.1) The importer is called 'NRM Genotype'
 .
