@@ -1,8 +1,8 @@
 Since version 3.28.1 the following applies
 
-# Specimen
+# Specimen (second row must be empty)
 First row is a header <p>
-Second row is empty (bug?) <p>
+Second row must be empty (bug?) <p>
 
 1. Collection Code *
 1. Specimen Identifier *
