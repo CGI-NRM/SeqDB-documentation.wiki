@@ -3,10 +3,11 @@
 ## backlog , hur många rack vill vi skanna in före 1juni.
 Mål -> 10 rack före 1 juli 
 
-1. Rodrigos sälprover, 4 plattor (96 rör per platta) 
-2. Rodrigos, papperslåda .... hur gör vi här, ska vi köpa in en mindre skrivare (barkod eller qr-kod) ?
+1. Rodrigos sälprover, 4 plattor (96 rör per platta) (Mixed Specimen) 
+2. Rodrigos, papperslåda .... hur gör vi här, ska vi köpa in en mindre skrivare (barkod eller qr-kod) ? (Mixed Specimen)
 3. Fortsätta med Mossa (finns redan 1 platta inlagd i systemet) , ca 3-4 plattor.
 4. Martin Irestedt, 2plattor - har han kandidater som vi kan flytta till micronic ?
+5. InsectBIOM, Andreia och Pjotr -> 1 platta -> (Mixed Specimen)
 
 
 skrivare -> kryo-papper ... så kan vi frysa ned <p> 
