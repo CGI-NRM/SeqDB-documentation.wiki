@@ -23,4 +23,9 @@ Common setting for both CGI and the DNA-LAB
 - **[[Setting : 'Admin Users', 'Accounts' and 'Groups']]**  SeqDB-configuration
 - **[[Changing password for user.]]** SeqDB-configuration 
 
+***
+## Questions.
 
+### DNA-LAB
+
+- **[[Question: DNA LAB [20190502] ]]** 
