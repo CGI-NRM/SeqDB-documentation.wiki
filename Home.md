@@ -29,3 +29,9 @@ Common setting for both CGI and the DNA-LAB
 ### DNA-LAB
 
 - **[[Question: DNA LAB [20190502] ]]** 
+
+### CGI
+
+- **[[Question: CGI [20190502] ]]** 
+
+
