@@ -4,7 +4,13 @@
 2. Instance running @NRM, dockerized
 3. URL: https://seqpublic.nrm.se/
 
-## Technologies
+## Tech-stack (mail from MP on 2018-03-09)
+Written in Java, MySQL-database. 
+
+1. Framework 'elide' (http://elide.io/)
+2. support for RSQL (https://github.com/jirutka/rsql-parser)
+3. http://elide.io/pages/guide/10-jsonapi.html#rsql.
+4. 'elide' also provides a swagger generator (https://swagger.io/)
 
 ## Where to find the code (mail from CG on 2019-04-18)
 
