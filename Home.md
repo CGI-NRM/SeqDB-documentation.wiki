@@ -24,6 +24,9 @@ Common setting for both CGI and the DNA-LAB
 - **[[Changing password for user.]]** SeqDB-configuration 
 
 ***
+## Public UI.
+
+***
 ## Questions.
 
 ### DNA-LAB
