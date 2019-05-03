@@ -5,6 +5,8 @@
 3. URL: https://seqpublic.nrm.se/
 
 ## Tech-stack (mail from MP on 2018-03-09)
+more details here -> https://bitbucket.org/aafc-mbb/seqdb/src/master/seqdb.service/ <p>
+
 Written in Java, MySQL-database. 
 
 1. Framework 'elide' (http://elide.io/)
