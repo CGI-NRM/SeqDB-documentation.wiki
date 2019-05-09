@@ -31,10 +31,10 @@ Common setting for both CGI and the DNA-LAB
 ***
 ## Releases
 
-**[[Releases]]**  Releases
+**[[Releases]]**  Releases dates for seqdb and seqdb-portal
 
 ***
-## Questions.
+## Questions from the teams
 
 ### DNA-LAB
 
