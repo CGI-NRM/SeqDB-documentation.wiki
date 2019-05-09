@@ -31,6 +31,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 **3.32-SNAPSHOT ( 1-2, message from AAFC about this snapshot)
 1. To create specimen using the UI you need to be an admin (regression)
 2. Some part of the Public UI (not ready yet) are not working with Postgres. If I remember correctly it’s related to sorting and/or filtering by dates and coordinates.
+3. new feature, back to the orignal-template using the 'position'-column
 
 # Releases seqdb.service ('seqdb-portal')
 accessible from the outside , https://seqpublic.nrm.se/ <p>
@@ -42,3 +43,12 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | ------------- | ------------- | ------------- | ------------- |
 | 2019-04-16  | 3.28.1  | -  | - |
 | 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
+
+
+***
+# Tests after each release, these are the basic test 
+
+## Additional tests 
+1. new features.
+2. bug fixes 
+3. etc
