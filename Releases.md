@@ -17,11 +17,18 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 
 | Date  | Version | information  | in production |
 | ------------- | ------------- | ------------- | ------------- |
-| 2018-03-08 | 3.28.1  | spring-boot  | 2019-04 (image : v3.28.1b)  |
-| 2019-05-03  | 3.32-SNAPSHOT*  | switch to Postgres 9.6   | 2019-05-10 ??  |
+| 2018-03-08 | 3.28.1  | spring-boot*  | 2019-04 (image : v3.28.1b)  |
+| 2019-05-03  | 3.32-SNAPSHOT**  | switch to Postgres 9.6   | 2019-05-10 ??  |
 | - | -  | -  | -  |
 
-*3.32-SNAPSHOT
+*changes in the Dockerfile
+
+1. New base image : openjdk:8 
+2. No need to deploy Tomcat.
+3. Use of seqdbconfig.yml for config
+4. CMD ["/usr/bin/java", "-jar", "-Dspring.config.additional-location=/root/seqdbconfig.yml","/root/seqdbweb.war"] 
+
+**3.32-SNAPSHOT ( 1-2, message from AAFC about this snapshot)
 1. To create specimen using the UI you need to be an admin (regression)
 2. Some part of the Public UI (not ready yet) are not working with Postgres. If I remember correctly it’s related to sorting and/or filtering by dates and coordinates.
 
