@@ -15,9 +15,9 @@ https://bitbucket.org/aafc-mbb/seqdb/src/master/
 only accessible from inside NRM <p>
 images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb 
 
-| Date  | Version | information  | additional |
+| Date  | Version | information  | in production |
 | ------------- | ------------- | ------------- | ------------- |
-| 2019-05-03  | 3.32-SNAPSHOT  | switch to Postgres 9.6   | Content Cell  |
+| 2019-05-03  | 3.32-SNAPSHOT  | switch to Postgres 9.6   | 2019-05-10 ??  |
 | - | -  | -  | -  |
 
 # Releases seqdb.service ('seqdb-portal')
@@ -29,4 +29,4 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | Date  | Version | information  | additional |
 | ------------- | ------------- | ------------- | ------------- |
 | 2019-04-16  | 3.28.1  | -  | - |
-| 2019-05-03  | 3.32-SNAPSHOT  | -  | -  |
+| 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
