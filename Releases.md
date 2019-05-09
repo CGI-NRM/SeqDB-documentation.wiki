@@ -17,8 +17,13 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 
 | Date  | Version | information  | in production |
 | ------------- | ------------- | ------------- | ------------- |
-| 2019-05-03  | 3.32-SNAPSHOT  | switch to Postgres 9.6   | 2019-05-10 ??  |
+| - | 3.28.1  | spring-boot  | 2019-04 (image : v3.28.1b)  |
+| 2019-05-03  | 3.32-SNAPSHOT*  | switch to Postgres 9.6   | 2019-05-10 ??  |
 | - | -  | -  | -  |
+
+*3.32-SNAPSHOT
+1. To create specimen using the UI you need to be an admin (regression)
+2. Some part of the Public UI (not ready yet) are not working with Postgres. If I remember correctly it’s related to sorting and/or filtering by dates and coordinates.
 
 # Releases seqdb.service ('seqdb-portal')
 accessible from the outside , https://seqpublic.nrm.se/ <p>
