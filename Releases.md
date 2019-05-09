@@ -1,6 +1,8 @@
 # Info
 Fetch war-file from : https://bitbucket.org/aafc-mbb/seqdb/downloads/ <p>
 Deployed using docker ; seqdb and seqdb-portal are on 2 different machines on the NRM-network <p>
+here is the docker-project ; https://github.com/DINA-Web/seqdb-docker <p>
+Images are pushed to docker-hub <p>
 SSL-cert, relying on the *.nrm.se cert
 
 ## Additional information
@@ -10,7 +12,8 @@ https://bitbucket.org/aafc-mbb/seqdb/src/master/
 
 
 # Releases seqdb.web ('seqdb')
-only accessible from inside NRM
+only accessible from inside NRM <p>
+images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb 
 
 | Date  | Version | information  | additional |
 | ------------- | ------------- | ------------- | ------------- |
@@ -19,7 +22,9 @@ only accessible from inside NRM
 
 # Releases seqdb.service ('seqdb-portal')
 accessible from the outside , https://seqpublic.nrm.se/ <p>
-coordinates , use of WGS84
+using the seqdb-database : coordinates , use of WGS84 (needs to be transformed) <p>
+images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui 
+
 
 | Date  | Version | information  | additional |
 | ------------- | ------------- | ------------- | ------------- |
