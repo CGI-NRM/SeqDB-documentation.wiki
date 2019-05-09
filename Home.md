@@ -29,6 +29,10 @@ Common setting for both CGI and the DNA-LAB
 - **[[Notes on the PublicUI]]** SeqDB Portal
 
 ***
+## Releases
+
+
+***
 ## Questions.
 
 ### DNA-LAB
