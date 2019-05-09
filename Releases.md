@@ -1,7 +1,10 @@
 # Info
 Fetch war-file from : https://bitbucket.org/aafc-mbb/seqdb/downloads/ <p>
 Deployed using docker ; seqdb and seqdb-portal are on 2 different machines on the NRM-network <p>
-here is the docker-project ; https://github.com/DINA-Web/seqdb-docker <p>
+here are  the docker-projects 
+1. https://github.com/DINA-Web/seqdb-docker
+2. https://github.com/Inkimar/seqdb_public-docker
+
 Images are pushed to docker-hub <p>
 SSL-cert, relying on the *.nrm.se cert
 
