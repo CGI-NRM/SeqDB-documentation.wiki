@@ -20,18 +20,18 @@
 
 
 
-### NOTE 3 createUsersSetPrivileges.sql
+### NOTE 3 : createUsersSetPrivileges.sql
 
 1. Create roles using createUsersSetPrivileges.sql (https://bitbucket.org/aafc-mbb/seqdb/downloads/createUsersSetPrivileges.sql)
 1.1 Add the SQL-Commands from the 'createUsersSetPrivileges.sql'-file 
 
-### NOTE 4 build the tables
+### NOTE 4 : build the tables
 
 1. Start docker-seqdb -> builds the tables in the 'seqdb'-schema.
 
 ***
 
-### NOTE 5 add data from the insertSeqdbUsers.sql 
+### NOTE 5 : add data from the insertSeqdbUsers.sql 
 
 1. Add users to seqdb by running insertSeqdbUsers.sql (https://bitbucket.org/aafc-mbb/seqdb/downloads/insertSeqdbUsers.sql)
 
@@ -69,12 +69,12 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 
 ***
 
-### NOTE 4 , verify login
+### NOTE 6 :  verify login
  
 1. Username: Admin
 2. Password: Admin
 
-### NOTE 4 , verify the 'specimen'-link and the 'sample'-link
+### NOTE 7 :  verify the 'specimen'-link and the 'sample'-link
 
 1. login
 2. click the 'Specimens'-link
