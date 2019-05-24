@@ -77,6 +77,6 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 ### NOTE 4 , verify the 'specimen'-link and the 'sample'-link
 
 1. login
-2. click the 'specimen'-link
-3. click the 'sample'-link
+2. click the 'Specimens'-link
+3. click the 'Samples'-link
 
