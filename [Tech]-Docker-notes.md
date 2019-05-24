@@ -71,8 +71,8 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 
 ### NOTE 4 , verify 
  
-Username: Admin
-Password: Admin
+1. Username: Admin
+2. Password: Admin
 
 
 
