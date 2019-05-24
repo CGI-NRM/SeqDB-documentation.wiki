@@ -1,0 +1,82 @@
+# 3.32 Snapshot.
+
+
+***
+
+## Initial step:
+    1. Replace the application.yml file found in seqdb.web/src/main/resources with the application.yml file found in the Downloads repository on Bitbucket (https://bitbucket.org/aafc-mbb/seqdb/downloads/)
+
+### NOTE 1
+1.  'docker-compose up -d db'
+2.  'docker-compose up -d adminer' 
+3.  localhost:18080 , login and create schema **'seqdb'**
+
+### NOTE 2
+
+1. REVOKE CONNECT ON DATABASE seqdb_prod FROM PUBLIC;
+2. REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+
+
+3. create schema from 'adminer' : localhost:18080 -> ( Create seqdb schema -> CREATE SCHEMA seqdb;)
+
+
+
+### NOTE 3
+
+1. Create roles using createUsersSetPrivileges.sql (https://bitbucket.org/aafc-mbb/seqdb/downloads/createUsersSetPrivileges.sql)
+
+
+
+### NOTE 4
+
+1. Start docker-seqdb -> builds the tables in the 'seqdb'-schema.
+
+***
+
+### NOTE 5 add data from the insertSeqdbUsers.sql 
+
+1. Add users to seqdb by running insertSeqdbUsers.sql (https://bitbucket.org/aafc-mbb/seqdb/downloads/insertSeqdbUsers.sql)
+
+
+1.1 
+insert into seqdb.people (NameFamily, NameGiven,LastModified) values 
+('admin','admin','2019-01-01'),
+('user','user','2019-01-01');
+
+1.2
+insert into seqdb.accounts (PeopleID,AccountName,AccountPw,AccountStatus,AccountType,ApiKey,LastModified) values 
+(1,'Admin','$2a$10$2AdGg40oWZdmL288StGGhO88VPXGOv6K548k8DbfRhza1rrkbnuci','Active','Admin','adminkey','2019-01-01'), 
+(2,'User','$2a$10$xWykm3LUauNxthMDhfXGfeeYFVsvVaN5uJk8C.1oTVV77ea0.nT4a','Active','User','userkey','2019-01-01');
+
+1.3
+insert into seqdb.groups (GroupName,DefaultRights,LastModified) values 
+('Admin Group','0000','2019-01-01'), 
+('User Group','0000','2019-01-01'), 
+('CNC Loan Diptera','0000','2019-01-01'), 
+('CNC Loan General','0000','2019-01-01'), 
+('CNC Loan Staff','0000','2019-01-01'), 
+('CNC Loan Client','0000','2019-01-01'), 
+('Public','1000','2019-01-01');
+
+1.4
+insert into seqdb.accountsgroups (AccountID,GroupID,Rights,Admin,LastModified) values 
+(1,1,'1111','true','2019-01-01'), 
+(2,2,'1111','true','2019-01-01');
+
+1.5
+insert into seqdb.accountprofiles (AccountID,LastModified) values
+(1,'2019-01-01'),
+(2,'2019-01-01');
+
+
+***
+
+
+
+Here is the default account info:
+ 
+Username: Admin
+Password: Admin
+
+
+
