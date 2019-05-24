@@ -81,3 +81,8 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 3. click the 'Samples'-link
 
 ### NOTE 8 :  verify the import of specimens and import of samples.
+
+1. generic -> referring to 'sample_working.xlsx'
+2. create a group ,  'NRM-DNA' (all rights)
+2. 'specimen collection' -> create ->  'LARHED' (chosen group-name='NRM-DNA')
+
