@@ -21,13 +21,12 @@
 
 
 
-### NOTE 3
+### NOTE 3 createUsersSetPrivileges.sql
 
 1. Create roles using createUsersSetPrivileges.sql (https://bitbucket.org/aafc-mbb/seqdb/downloads/createUsersSetPrivileges.sql)
+1.1 Add the SQL-Commands from the 'createUsersSetPrivileges.sql'-file 
 
-
-
-### NOTE 4
+### NOTE 4 build the tables
 
 1. Start docker-seqdb -> builds the tables in the 'seqdb'-schema.
 
