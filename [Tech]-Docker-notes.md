@@ -82,7 +82,9 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 
 ### NOTE 8 :  verify the import of specimens and import of samples.
 
-1. generic -> referring to 'sample_working.xlsx'
-2. create a group ,  'NRM-DNA' (all rights)
-2. 'specimen collection' -> create ->  'LARHED' (chosen group-name='NRM-DNA')
+1. generic -> referring to the 'sample_working.xlsx'
+2. Create a 'Group':   'NRM-DNA' (all rights)
+3. Create a 'Specimen Collection':  'specimen collection' ->  'LARHED' (chosen group-name='NRM-DNA')
+4. Create a 'storage Container Type'
+5. Add a 'storage container' 
 
