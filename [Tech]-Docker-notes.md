@@ -90,10 +90,14 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 
 4. **import specimen-file**: https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/dna-lab/specimen_working.xlsx 
 5. verify-1 the import of the specimen file : result=OK (96 records) 
-5. verify-2 the import of the specimen file : press the 'Specimens'-link : Result=OK (96 records)
+6. verify-2 the import of the specimen file : press the 'Specimens'-link : Result=OK (96 records)
 
-6. Create a 'storage Container Type'
+7. Create a 'storage Container Type'
 group name = NRM-DNA, container type name = 96well, container type = 'micronic 96 barcoded', number of columns = 12, number of rows = 8, total numbers of wells = 96
-7. Add a 'storage container' 
+8. Add a 'storage container' 
 group name = NRM-DNA, container name = 3000142933 , container type = 96well
 
+9. **import the sample-file** : https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/dna-lab/sample_working.xlsx 
+10. verify-1 the import of the sample file : result=OK (96 records)  
+11. verify-2 the import of the sample file : press the 'Samples'-link : Result=OK (96 records)
+12. verify-3 press the 'Samples'-link : press the first record 'D1305' (Result=OK) , view of the 'rack' (Result=OK) 
