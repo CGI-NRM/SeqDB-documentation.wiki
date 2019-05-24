@@ -77,10 +77,11 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 ### NOTE 7 :  verify the 'specimen'-link and the 'sample'-link
 
 1. login
-2. click the 'Specimens'-link
+2. click the 'Specimens'-link 
 3. click the 'Samples'-link
 
 ### NOTE 8 :  verify the import of specimens and import of samples.
+import specimen-file: https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/dna-lab/specimen_working.xlsx 
 
 1. generic -> referring to the 'sample_working.xlsx'
 2. Create a 'Group':   'NRM-DNA' (all rights)
