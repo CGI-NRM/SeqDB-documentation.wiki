@@ -6,16 +6,15 @@
 ## Initial step:
     1. Replace the application.yml file found in seqdb.web/src/main/resources with the application.yml file found in the Downloads repository on Bitbucket (https://bitbucket.org/aafc-mbb/seqdb/downloads/)
 
-### NOTE 1
+### NOTE 1 : start up database and adminer
 1.  'docker-compose up -d db'
 2.  'docker-compose up -d adminer' 
 3.  localhost:18080 , login and create schema **'seqdb'**
 
-### NOTE 2
+### NOTE 2 : from 'adminer' , run the commands 
 
 1. REVOKE CONNECT ON DATABASE seqdb_prod FROM PUBLIC;
 2. REVOKE CREATE ON SCHEMA public FROM PUBLIC;
-
 
 3. create schema from 'adminer' : localhost:18080 -> ( Create seqdb schema -> CREATE SCHEMA seqdb;)
 
