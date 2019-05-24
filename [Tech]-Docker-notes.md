@@ -88,11 +88,12 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 2. Create a 'Group':   'NRM-DNA' (all rights)
 3. Create a 'Specimen Collection':  'specimen collection' ->  'LARHED' (chosen group-name='NRM-DNA')
 
-1. import specimen-file: https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/dna-lab/specimen_working.xlsx 
-2. verify the import of the specimen file : result=OK.
+4. **import specimen-file**: https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/dna-lab/specimen_working.xlsx 
+5. verify-1 the import of the specimen file : result=OK (96 records) 
+5. verify-2 the import of the specimen file : press the 'Specimens'-link : Result=OK (96 records)
 
-4. Create a 'storage Container Type'
+6. Create a 'storage Container Type'
 group name = NRM-DNA, container type name = 96well, container type = 'micronic 96 barcoded', number of columns = 12, number of rows = 8, total numbers of wells = 96
-5. Add a 'storage container' 
+7. Add a 'storage container' 
 group name = NRM-DNA, container name = 3000142933 , container type = 96well
 
