@@ -80,3 +80,4 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 2. click the 'Specimens'-link
 3. click the 'Samples'-link
 
+### NOTE 8 :  verify the import of specimens and import of samples.
