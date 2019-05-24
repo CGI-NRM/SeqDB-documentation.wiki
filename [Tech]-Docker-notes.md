@@ -69,10 +69,14 @@ insert into seqdb.accountprofiles (AccountID,LastModified) values
 
 ***
 
-### NOTE 4 , verify 
+### NOTE 4 , verify login
  
 1. Username: Admin
 2. Password: Admin
 
+### NOTE 4 , verify the 'specimen'-link and the 'sample'-link
 
+1. login
+2. click the 'specimen'-link
+3. click the 'sample'-link
 
