@@ -1,4 +1,6 @@
-# Test import of specimen and sample (column='position')
+# Testing DNA-LAB
+
+## Test import of specimen and sample (column='position')
 
 1. Account, view groups, create groups **'NRM-DNA'** (read+write+delete+create)
 2. Specimen collection -> 'Add new specimen collection'-> 'RODESP' (group-name=**'NRM-DNA'**)
