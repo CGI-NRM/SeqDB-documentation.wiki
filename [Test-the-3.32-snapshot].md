@@ -20,3 +20,12 @@ remove all samples:
 2. delete from samples;
 
 ## Testing CGI
+**pre-work before import.**
+
+1. add groups : NRM-CGI (all rights)
+2. add 'storage container type' = columns=12, rows=8. micronic96
+3. add 'storage container' = 3000142742 (fill by order row), 'micronic96'
+
+
+Test the 'NRM Genotype'-importer. <p>
+Test -> WORKS!
