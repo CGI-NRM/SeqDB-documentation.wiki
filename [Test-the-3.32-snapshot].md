@@ -19,3 +19,4 @@ remove all samples:
 1. delete from locations;
 2. delete from samples;
 
+## Testing CGI
