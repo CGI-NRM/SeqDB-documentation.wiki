@@ -10,7 +10,7 @@
 ***
 
 1. import specimen excel -> OK -> 197 records imported.
-2. import sample excel -> with 'position'-column  
+2. import sample excel -> with 'position'-column  (163 samples) -> NOT OK ( 5juni, mail to aafc)
 
 ***
 remove all samples:
