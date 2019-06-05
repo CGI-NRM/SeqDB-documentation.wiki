@@ -9,5 +9,5 @@
 
 ***
 
-1. import specimen excel, with 'position'-column -> OK -> 197 records imported.
-
+1. import specimen excel -> OK -> 197 records imported.
+2. import sample excel -> with 'position'-column  
