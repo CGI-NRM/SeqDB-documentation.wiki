@@ -7,4 +7,4 @@
 
 # for postgresql
 
-    1. url : postgresql://db/seqdbweb
+    1. url : postgresql:/db/seqdbweb
