@@ -11,3 +11,9 @@
 
 1. import specimen excel -> OK -> 197 records imported.
 2. import sample excel -> with 'position'-column  
+
+***
+remove all samples:
+1. delete from locations;
+2. delete from samples;
+
