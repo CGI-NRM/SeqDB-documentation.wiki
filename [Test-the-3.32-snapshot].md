@@ -6,3 +6,8 @@
 4. Add new container type, (1) container type details = '9x9 papperslåda' ,(2) container type='Starsted 9x9', (3) columns='9', (4) rows='9'
 5. Add new Container : (1) Harbour_Seal_2014-01 + (2) Harbour_Seal_2014-02
 
+
+***
+
+1. import specimen excel, with 'position'-column -> OK -> 197 records imported.
+
