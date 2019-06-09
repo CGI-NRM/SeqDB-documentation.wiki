@@ -2,8 +2,8 @@ wip.
 
 
 ***
+use 'adminer' , dockerized, to manage your seqdb.
 
-
-delete from locations;
-delete from genotypes;
-delete from alleles;
+1. delete from locations;
+2. delete from genotypes;
+3. delete from alleles;
