@@ -12,7 +12,7 @@
 ***
 
 1. import specimen excel (HarbourSeal2014specimenTemplate.xlsx) -> OK -> 197 records imported.
-2. import sample excel -> with 'position'-column  (163 samples) -> NOT OK ( 5juni, mail to aafc)
+2. import sample excel (sampleTemplate Harbour Seals-2boxes_with-Position_column_working.xlsx) -> with 'position'-column  (163 samples) ->  OK ( 10june)
 
 ***
 remove all samples:
