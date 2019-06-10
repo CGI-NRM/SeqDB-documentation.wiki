@@ -11,7 +11,7 @@
 
 ***
 
-1. import specimen excel -> OK -> 197 records imported.
+1. import specimen excel (HarbourSeal2014specimenTemplate.xlsx) -> OK -> 197 records imported.
 2. import sample excel -> with 'position'-column  (163 samples) -> NOT OK ( 5juni, mail to aafc)
 
 ***
