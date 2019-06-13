@@ -6,7 +6,8 @@
 4. press the link : seqdb_prod -> 'create schema' -> 'seqdb'
 5. docker-compose up -d seqdb
 6. add users according to xxx-file
-7. configure the file postgresql.conf 
+7. configure  postgresql.conf.file  (sql-command 'show config_file)
+8. file is located -> /var/lib/postgresql/data/postgresql.conf
 8. check the settings with the sql-command :
 
 `select name,context, unit, setting, boot_val, reset_val `
@@ -22,3 +23,9 @@ use 'adminer' , dockerized, to manage your seqdb.
 1. delete from locations;
 2. delete from genotypes;
 3. delete from alleles;
+
+***
+
+## references
+1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
+2. https://www.jamescoyle.net/how-to/3019-how-to-change-the-listening-port-for-postgresql-database
