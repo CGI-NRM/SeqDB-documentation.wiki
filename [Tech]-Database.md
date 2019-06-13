@@ -6,6 +6,12 @@
 4. press the link : seqdb_prod -> 'create schema' -> 'seqdb'
 5. docker-compose up -d seqdb
 6. add users according to xxx-file
+7. check the settings :
+
+`select name,context, unit, setting, boot_val, reset_val `
+`from pg_settings`
+`where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') `
+`order by context,name;`
 
 
 
