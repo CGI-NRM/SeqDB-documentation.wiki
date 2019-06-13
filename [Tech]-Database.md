@@ -1,12 +1,13 @@
 # create the db (created by the seqdb-app when the seqdb-schema has been created)
 
-1. docker-compose up -d db 
+1. docker-compose up -d db ( running on OS=debian 9.9 , postgres 9.6)
 2. docker-compose up -d adminer
 3. create schema -> localhost:18080 -> login to 'seqdb_prod'-database with credentials 
 4. press the link : seqdb_prod -> 'create schema' -> 'seqdb'
 5. docker-compose up -d seqdb
 6. add users according to xxx-file
-7. check the settings :
+7. configure the file postgresql.conf 
+8. check the settings with the sql-command :
 
 `select name,context, unit, setting, boot_val, reset_val `
 `from pg_settings`
