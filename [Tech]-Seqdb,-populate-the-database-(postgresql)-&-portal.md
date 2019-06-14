@@ -45,6 +45,13 @@ or
 3. delete from alleles;
 
 ***
+# test on wrangler.
+
+edit the docker-compose.yml-file
+1. set version to '3.0' 
+2. change to VIRTUAL_HOST=seqdb-beta.dina-web.net 
+3. postgres-configuration files, postgresql must be available to remote machines ....
+
 
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
