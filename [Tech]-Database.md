@@ -32,14 +32,14 @@
 1. use 'adminer' (dockerized)  to manage your seqdb.
 
 or
-1. > psql (sudo apt-get install -y postgresql-client) 
-2. > psql -d seqdb_prod -U brf -hlocalhost 
+1. $ psql (sudo apt-get install -y postgresql-client) 
+2. $ psql -d seqdb_prod -U brf -hlocalhost 
 3. seqdb_prod=# SET search_path TO seqdb; (connect to the seqdb-schema)
 4. seqdb_prod=# \dt (show relations)
 5 seqdb_prod=# \q (to quit) 
 
 
-
+## remove
 1. delete from locations;
 2. delete from genotypes;
 3. delete from alleles;
