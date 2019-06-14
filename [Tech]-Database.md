@@ -15,6 +15,15 @@
 `where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') `
 `order by context,name;`
 
+***
+# start up the portal.
+**13 Juni .**
+* seqdb_public | # There is insufficient memory for the Java Runtime Environment to continue.
+* seqdb_public | # Native memory allocation (mmap) failed to map 184549376 bytes for committing reserved memory.
+* seqdb_public | OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000000078f080000, 184549376, 0) failed; error='Cannot allocate memory' (errno=12)
+* seqdb_public | # An error report file with more information is saved as:
+* seqdb_public | # //hs_err_pid1.log
+
 
 
 ***
