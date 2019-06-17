@@ -14,6 +14,7 @@
 ***
 `select name,context, unit, setting, boot_val, reset_val from pg_settings where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') order by context,name;`
 
+
 **B)**
 
 1. login to container : docker exec -it shared_seqdb_database bash 
@@ -68,6 +69,29 @@ edit the docker-compose.yml-file
 4. network_mode: bridge
  NOTE: postgres-configuration files, postgresql must be available to remote machines ....
 5. following **'B'** - creating schema etc.
+
+## docker image
+
+1. apt-get update
+2. apt-get install vim
+
+
+Description:	Debian GNU/Linux 9.9 (stretch)
+
+https://www.cyberciti.biz/faq/how-to-install-setup-postgresql-9-6-on-debian-linux-9/
+
+$ sudo systemctl start postgresql (funkar inte)
+
+https://stackoverflow.com/questions/34918025/how-to-restart-postgresql
+service postgresql restart
+[warn] No PostgreSQL clusters exist; see "man pg_createcluster" ... (warning).
+
+http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist.html
+
+1. pg_createcluster 9.6 main --start
+2. /etc/init.d/postgresql status
+3. /etc/init.d/postgresql restart
+
 
 
 ## references
