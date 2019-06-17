@@ -14,7 +14,7 @@
 **B)**
 
 1. login to container : docker exec -it shared_seqdb_database bash 
-2. # psql -d seqdb_prod -U brf 
+2. psql -d seqdb_prod -U brf 
 3. INFO: Revoke privileges for PUBLIC user 
 4. seqdb_prod=# REVOKE CONNECT ON DATABASE seqdb_prod FROM PUBLIC; 
 5. seqdb_prod=# REVOKE CREATE ON SCHEMA public FROM PUBLIC;
@@ -66,6 +66,7 @@ edit the docker-compose.yml-file
 3. set the netowork to 'bridge' for db and seqdb
 4. network_mode: bridge
  NOTE: postgres-configuration files, postgresql must be available to remote machines ....
+5. following **'B'** - creating schema etc.
 
 
 ## references
