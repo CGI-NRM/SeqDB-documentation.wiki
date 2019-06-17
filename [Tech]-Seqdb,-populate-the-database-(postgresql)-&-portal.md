@@ -111,3 +111,4 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 3. https://www.postgresql.org/docs/9.6/config-setting.html
 4. https://alvinalexander.com/blog/post/postgresql/log-in-postgresql-database
 5. https://bosnadev.com/2015/12/15/allow-remote-connections-postgresql-database-server/
+6. https://medium.com/better-programming/connect-from-local-machine-to-postgresql-docker-container-f785f00461a7
