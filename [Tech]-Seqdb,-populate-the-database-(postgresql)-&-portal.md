@@ -9,7 +9,12 @@
 6. add users according to xxx-file
 7. configure  postgresql.conf.file  (sql-command 'show config_file)
 8. file is located -> /var/lib/postgresql/data/postgresql.conf
-8. check the settings with the sql-command :
+9. check the settings with the sql-command :
+
+`select name,context, unit, setting, boot_val, reset_val `
+`from pg_settings`
+`where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') `
+`order by context,name;`
 
 **B)**
 
@@ -20,16 +25,14 @@
 5. seqdb_prod=# REVOKE CREATE ON SCHEMA public FROM PUBLIC;
 6. INFO: Create schema 
 7. seqdb_prod=# CREATE SCHEMA seqdb;
+8. insert ...
 
 
 
-`select name,context, unit, setting, boot_val, reset_val `
-`from pg_settings`
-`where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') `
-`order by context,name;`
+
 
 ***
-# start up the portal.
+# start up the portal (local machine)
 **13 Juni .**
 * seqdb_public | # There is insufficient memory for the Java Runtime Environment to continue.
 * seqdb_public | # Native memory allocation (mmap) failed to map 184549376 bytes for committing reserved memory.
