@@ -96,12 +96,14 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 6. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 
 ## troubleshoot
-1. ./var/lib/postgresql/data/postgresql.conf
-2. ./var/lib/postgresql/data/pg_hba.conf
+1. ./var/lib/postgresql/data/postgresql.conf ( or this ? -> /etc/postgresql/9.6/main/postgresql.conf )
+2. ./var/lib/postgresql/data/pg_hba.conf ( or this? -> /etc/postgresql/9.6/main/pg_hba.conf)
+3. check which config with the sql-command.
 - add to pg_hba.conf 
 3. host    all             all              0.0.0.0/0                       md5
 4. host    all             all              ::/0                            md5
-
+5. root@cf62b05a203f:~# /etc/init.d/postgresql restart
+6. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
 
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
