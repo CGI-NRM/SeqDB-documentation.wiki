@@ -13,15 +13,13 @@
 
 **B)**
 
-login to container : docker exec -it shared_seqdb_database bash 
-
-**Create a database in Postgres**
-1. createdb -E UTF8 --locale=en_CA.UTF-8 seqdb_prod
-2. Access psql on seqdb_prod database -> psql seqdb_prod
-3. Revoke privileges for PUBLIC user
-4. REVOKE CONNECT ON DATABASE seqdb_prod FROM PUBLIC;
-5. REVOKE CREATE ON SCHEMA public FROM PUBLIC;
-6. Create schema -> CREATE SCHEMA seqdb;
+1. login to container : docker exec -it shared_seqdb_database bash 
+2. # psql -d seqdb_prod -U brf 
+3. INFO: Revoke privileges for PUBLIC user 
+4. seqdb_prod=# REVOKE CONNECT ON DATABASE seqdb_prod FROM PUBLIC; 
+5. seqdb_prod=# REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+6. INFO: Create schema 
+7. seqdb_prod=# CREATE SCHEMA seqdb;
 
 
 
@@ -47,8 +45,8 @@ login to container : docker exec -it shared_seqdb_database bash
 1. use 'adminer' (dockerized)  to manage your seqdb.
 
 or
-1. $ psql (sudo apt-get install -y postgresql-client) 
-2. $ psql -d seqdb_prod -U brf -hlocalhost 
+1. $ installera 'psql' : sudo apt-get install -y postgresql-client
+2. $ psql -d seqdb_prod -U brf -h localhost 
 3. seqdb_prod=# SET search_path TO seqdb; (connect to the seqdb-schema)
 4. seqdb_prod=# \dt (show relations)
 5 seqdb_prod=# \q (to quit) 
