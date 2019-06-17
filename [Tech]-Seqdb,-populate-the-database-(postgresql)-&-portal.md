@@ -100,4 +100,5 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
 2. https://www.jamescoyle.net/how-to/3019-how-to-change-the-listening-port-for-postgresql-database
 3. https://www.postgresql.org/docs/9.6/config-setting.html
-4. https://alvinalexander.com/blog/post/postgresql/log-in-postgresql-database 
+4. https://alvinalexander.com/blog/post/postgresql/log-in-postgresql-database
+5. https://bosnadev.com/2015/12/15/allow-remote-connections-postgresql-database-server/
