@@ -13,6 +13,8 @@
 
 **B)**
 
+login to container : docker exec -it shared_seqdb_database bash 
+
 **Create a database in Postgres**
 1. createdb -E UTF8 --locale=en_CA.UTF-8 seqdb_prod
 2. Access psql on seqdb_prod database -> psql seqdb_prod
