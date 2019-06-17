@@ -95,6 +95,9 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 5. root@cf62b05a203f:~# vim /etc/postgresql/9.6/main/pg_hba.conf ( host    all             all             0.0.0.0/0               md5)
 6. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 
+## troubleshoot
+1. ./var/lib/postgresql/data/postgresql.conf
+2. ./var/lib/postgresql/data/pg_hba.conf
 
 
 ## references
