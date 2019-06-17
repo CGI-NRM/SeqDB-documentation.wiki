@@ -98,6 +98,9 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 ## troubleshoot
 1. ./var/lib/postgresql/data/postgresql.conf
 2. ./var/lib/postgresql/data/pg_hba.conf
+- add to pg_hba.conf 
+3. host    all             all              0.0.0.0/0                       md5
+4. host    all             all              ::/0                            md5
 
 
 ## references
