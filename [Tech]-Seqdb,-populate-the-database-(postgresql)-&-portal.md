@@ -11,10 +11,8 @@
 8. file is located -> /var/lib/postgresql/data/postgresql.conf
 9. check the settings with the sql-command :
 
-`select name,context, unit, setting, boot_val, reset_val `
-`from pg_settings`
-`where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') `
-`order by context,name;`
+***
+`select name,context, unit, setting, boot_val, reset_val from pg_settings where name in ('listen_addresses', 'max_connections','shared_buffers', 'effective_cache_size','work_mem', 'maintenance_work_mem') order by context,name;`
 
 **B)**
 
@@ -52,7 +50,7 @@ or
 2. $ psql -d seqdb_prod -U brf -h localhost 
 3. seqdb_prod=# SET search_path TO seqdb; (connect to the seqdb-schema)
 4. seqdb_prod=# \dt (show relations)
-5 seqdb_prod=# \q (to quit) 
+5. seqdb_prod=# \q (to quit) 
 
 
 ## remove
