@@ -91,6 +91,8 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 1. pg_createcluster 9.6 main --start
 2. /etc/init.d/postgresql status
 3. /etc/init.d/postgresql restart
+4. grep listen /etc/postgresql/9.6/main/postgresql.conf (listen_addresses='*')
+5. root@cf62b05a203f:~# vim /etc/postgresql/9.6/main/pg_hba.conf ( host    all             all             0.0.0.0/0               md5)
 
 
 
