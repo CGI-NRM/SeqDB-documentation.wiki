@@ -128,6 +128,8 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 
 ALTER TABLE seqdb.testusers OWNER to brf;
 
+## jämför med detta projekt (18 Juni)
+-> https://github.com/bioatlas/ala-docker/blob/develop/docker-compose.yml#L266-L274 
 
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
