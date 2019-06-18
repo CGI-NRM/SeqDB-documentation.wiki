@@ -105,6 +105,9 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 5. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 6. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
 
+## show all schemas.
+ SELECT schema_name FROM information_schema.schemata;
+
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
 2. https://www.jamescoyle.net/how-to/3019-how-to-change-the-listening-port-for-postgresql-database
