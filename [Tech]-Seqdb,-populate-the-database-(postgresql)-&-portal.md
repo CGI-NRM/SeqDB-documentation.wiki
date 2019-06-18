@@ -105,8 +105,29 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 5. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 6. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
 
-## show all schemas.
+## show all schemas. funkar inte ...
  SELECT schema_name FROM information_schema.schemata;
+
+## alternativ sql-file
+* CREATE DATABASE seqdb_prod;
+* CREATE USER brf WITH PASSWORD 'brf';
+* \connect seqdb_prod;
+* create schema seqdb;
+* ALTER SCHEMA seqdb OWNER TO brf;
+
+* CREATE TABLE seqdb.testusers
+* (
+*     id serial NOT NULL,
+*     username text NOT NULL,
+*     password text NOT NULL,
+*     expiration_time timestamp without time zone,
+*     account_locked boolean NOT NULL DEFAULT false,
+*     CONSTRAINT users_pkey PRIMARY KEY (id),
+*     CONSTRAINT users_username_key UNIQUE (username)
+* );
+
+ALTER TABLE seqdb.testusers OWNER to brf;
+
 
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
