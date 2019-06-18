@@ -7,7 +7,7 @@
 4. press the link : seqdb_prod -> 'create schema' -> 'seqdb'
 5. docker-compose up -d seqdb
 6. add users according to xxx-file
-7. configure  postgresql.conf.file  (sql-command 'show config_file)
+7. configure  postgresql.conf.file  (sql-command 'show config_file')
 8. file is located -> /var/lib/postgresql/data/postgresql.conf
 9. check the settings with the sql-command :
 
@@ -112,3 +112,8 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 4. https://alvinalexander.com/blog/post/postgresql/log-in-postgresql-database
 5. https://bosnadev.com/2015/12/15/allow-remote-connections-postgresql-database-server/
 6. https://medium.com/better-programming/connect-from-local-machine-to-postgresql-docker-container-f785f00461a7
+
+## Annat
+1. https://medium.com/better-programming/7-habits-of-highly-effective-programmers-563ee3b63f33
+2. https://medium.com/better-programming/docker-entrypoint-and-command-f949c5cfb8a6
+
