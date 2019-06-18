@@ -128,8 +128,32 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 
 ALTER TABLE seqdb.testusers OWNER to brf;
 
-## jämför med detta projekt (18 Juni)
--> https://github.com/bioatlas/ala-docker/blob/develop/docker-compose.yml#L266-L274 
+## jämför med detta projekt (18 Juni med Manash)
+1. https://github.com/bioatlas/ala-docker/blob/develop/docker-compose.yml#L266-L274 
+2. https://github.com/bioatlas/ala-docker/blob/develop/env/layersservice.template
+3. https://github.com/bioatlas/ala-docker/blob/develop/postgis/layersdb.sql
+
+
+***
+innehålla i 
+
+SET statement_timeout = 0;
+SET lock_timeout = 0;
+SET client_encoding = 'UTF8';
+SET standard_conforming_strings = off;
+SET check_function_bodies = false;
+SET client_min_messages = warning;
+SET escape_string_warning = off;
+
+SET search_path = public, pg_catalog;
+
+SET default_with_oids = false;
+
+--drop database layersdb;
+
+create database layersdb;
+
+\connect layersdb;
 
 ## references
 1. https://stackoverflow.com/questions/3602450/where-are-my-postgres-conf-files 
