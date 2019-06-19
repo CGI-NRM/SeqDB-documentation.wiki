@@ -162,6 +162,8 @@ create database layersdb;
 4. https://alvinalexander.com/blog/post/postgresql/log-in-postgresql-database
 5. https://bosnadev.com/2015/12/15/allow-remote-connections-postgresql-database-server/
 6. https://medium.com/better-programming/connect-from-local-machine-to-postgresql-docker-container-f785f00461a7
+7. https://www.postgresql.org/docs/9.6/
+8. https://www.postgresql.org/docs/9.6/app-pgdump.html (pg_dump and restore ... ) 
 
 ## Annat
 1. https://medium.com/better-programming/7-habits-of-highly-effective-programmers-563ee3b63f33
