@@ -26,6 +26,8 @@
 * Number of Column :12 
 * Number of Rows : 8 
 
+Q: Collection code = NRM-CGI ? needed or not ?
+
 ## Verify the Import
 Do the following 3 checks ; Collections, Genotypes and Storage
 
