@@ -21,6 +21,8 @@
 5. The excel-sheet contains 96 records
 6. If the import is successful → You should get the feedback the import was without errors
 
+### note on version 3.32
+1. need to create the 'Container type' Column = 8 and Row = 12 (96 wells) before going forward
 
 ## Verify the Import
 Do the following 3 checks ; Collections, Genotypes and Storage
