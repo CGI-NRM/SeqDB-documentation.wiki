@@ -26,7 +26,7 @@ remove all samples:
 1. add groups : NRM-CGI (all rights)
 2. add 'storage container type' = columns=12, rows=8. micronic96
 3. add 'storage container' = 3000142742 (fill by order row), 'micronic96'
-4. Test the 'NRM Genotype'-importer.
+4. Test the 'NRM Genotype'-importer. ( file : https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example-wgs84.xlsx )
 5. Test -> WORKS!
 
 ## Testing: Locally 'seqpublic.nrm.se' ( same docker-compose.yml-file)
@@ -36,4 +36,4 @@ remove all samples:
     - container_name: seqdb_public
     - environment:
       - VIRTUAL_HOST=seqpublic.nrm.se
- 
+ 2. fails with an elide&hibernate error
