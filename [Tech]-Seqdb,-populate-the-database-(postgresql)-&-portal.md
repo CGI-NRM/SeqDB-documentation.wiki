@@ -99,18 +99,17 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 
 1. hostname='dina-services', running seqdb_public
    - dina@dina-services:~/repos/seqdb_public-docker$ docker exec -it seqdb_public bash
-   - root@5183fcae3d56:/# ping db
+   - root@5183fcae3d56:/# ping db ( 'db' is running on the seqdb-as machine)
    - PING db (193.10.57.76) 56(84) bytes of data.
    - 64 bytes from db (193.10.57.76): icmp_seq=1 ttl=63 time=0.270 ms
  
 
 2. hostname='seqdb-as', running seqdb
 
-5. root@cf62b05a203f:~# /etc/init.d/postgresql restart
-6. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
+## troubleshoot postgresql:
+1. root@cf62b05a203f:~# /etc/init.d/postgresql restart
+2. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
 
-## show all schemas. funkar inte ...
- SELECT schema_name FROM information_schema.schemata;
 
 ## alternativ sql-file
 * CREATE DATABASE seqdb_prod;
@@ -139,7 +138,7 @@ ALTER TABLE seqdb.testusers OWNER to brf;
 
 
 ***
-innehålla i 
+content of 
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
