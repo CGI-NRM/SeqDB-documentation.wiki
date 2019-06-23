@@ -8,7 +8,7 @@
 5. docker-compose up -d seqdb
 6. add users according to xxx-file
 7. configure  postgresql.conf.file  (sql-command 'show config_file')
-8. file is located -> /var/lib/postgresql/data/postgresql.conf
+8. file is located -> /var/lib/postgresql/data/postgresql.conf ( look for the row : listen_addresses = '*' )
 9. check the settings with the sql-command :
 
 ***
