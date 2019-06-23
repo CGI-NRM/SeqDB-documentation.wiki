@@ -96,12 +96,16 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 6. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 
 ## troubleshoot
-1. ./var/lib/postgresql/data/postgresql.conf ( or this ? -> /etc/postgresql/9.6/main/postgresql.conf )
-2. ./var/lib/postgresql/data/pg_hba.conf ( or this? -> /etc/postgresql/9.6/main/pg_hba.conf)
-3. check which config with the sql-command.
-- add to pg_hba.conf 
-3. host    all             all              0.0.0.0/0                       md5
-4. host    all             all              ::/0                            md5
+
+1. hostname='dina-services', running seqdb_public
+   - dina@dina-services:~/repos/seqdb_public-docker$ docker exec -it seqdb_public bash
+   - root@5183fcae3d56:/# ping db
+   - PING db (193.10.57.76) 56(84) bytes of data.
+   - 64 bytes from db (193.10.57.76): icmp_seq=1 ttl=63 time=0.270 ms
+ 
+
+2. hostname='seqdb-as', running seqdb
+
 5. root@cf62b05a203f:~# /etc/init.d/postgresql restart
 6. OBS , it is not enough to just restart postgresql  - you have to restart the container (Manash-memo)
 
