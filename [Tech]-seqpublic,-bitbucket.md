@@ -1,3 +1,6 @@
+# fetch the artifact from : https://bitbucket.org/aafc-mbb/seqdb/downloads/ 
+seqdb.service-3.32-SNAPSHOT.war
+
 # Code
 1. public UI is there: https://bitbucket.org/aafc-mbb/seqdb/src/master/seqdb.service/
     - AppMessages.ts : översättningsfil
