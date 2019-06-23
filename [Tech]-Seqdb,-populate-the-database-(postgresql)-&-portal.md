@@ -60,21 +60,6 @@ or
 3. delete from alleles;
 
 ***
-# test on wrangler.
-
-edit the docker-compose.yml-file
-1. set version to '3.0' 
-2. change to VIRTUAL_HOST=seqdb-beta.dina-web.net 
-3. set the netowork to 'bridge' for db and seqdb
-4. network_mode: bridge
- NOTE: postgres-configuration files, postgresql must be available to remote machines ....
-5. following **'B'** - creating schema etc.
-
-## docker image
-
-1. apt-get update
-2. apt-get install vim
-
 
 Description:	Debian GNU/Linux 9.9 (stretch)
 
