@@ -19,7 +19,8 @@ remove all samples:
 1. delete from locations;
 2. delete from samples;
 
-## Testing CGI
+# Testing CGI
+
 **pre-work before import.**
 
 1. add groups : NRM-CGI (all rights)
