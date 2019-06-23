@@ -30,4 +30,10 @@ remove all samples:
 5. Test -> WORKS!
 
 ## Testing: Locally 'seqpublic.nrm.se' ( same docker-compose.yml-file)
+
+ 1. seqpublic:
+    - image: dina/seqdb_ui:3.32b-SNAPSHOT
+    - container_name: seqdb_public
+    - environment:
+      - VIRTUAL_HOST=seqpublic.nrm.se
  
