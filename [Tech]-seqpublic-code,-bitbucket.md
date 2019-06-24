@@ -9,6 +9,11 @@ seqdb.service-3.32-SNAPSHOT.war
 3. Code related to entities in the database is there:
    - https://bitbucket.org/aafc-mbb/seqdb/src/master/seqdb.dbi/
 
+# compile
+
+1. mvn --projects seqdb.dbi install
+2. mvn --projects seqdb.service install
+
 # notes
 
 1. ts , TypeScript (https://www.typescriptlang.org/docs/home.html)
