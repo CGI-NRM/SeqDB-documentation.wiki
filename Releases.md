@@ -49,7 +49,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | ------------- | ------------- | ------------- | ------------- |
 | 2019-04-16  | 3.28.1  | -  | - |
 | 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
-| 2019-06-25  | 3.32  | tested, 'arctos' is working (but not 'bear'*)  | -  |
+| 2019-06-25  | 3.32  | tested, 'arctos' is working ('bear' nor 'björn' does not work *)  | -  |
 | - | - | -  | - |
 
 * note: the ability to bulk-edit vernacular-name has been removed from the excel-file (seqdb 3.32)
