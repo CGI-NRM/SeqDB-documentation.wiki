@@ -50,13 +50,14 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | 2019-04-16  | 3.28.1  | -  | - |
 | 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
 | 2019-06-25  | 3.32  | tested, 'arctos' is working (but not 'bear'*)  | -  |
+| - | - | -  | - |
 
-* note: the ability to bulk-edit vernacular-name has been removed from the excel-file
+* note: the ability to bulk-edit vernacular-name has been removed from the excel-file (seqdb 3.32)
 
 ***
 # Tests after each release, these are the basic test 
 
 ## Additional tests 
-1. new features.
-2. bug fixes 
-3. etc
+1. are there any new features ?
+2. bugs reported and have they been fixed ?
+3. performance issues ?
