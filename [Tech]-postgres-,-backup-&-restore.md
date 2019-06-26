@@ -12,3 +12,7 @@ https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgre
 1. docker exec db sh -c 'exec pg_dump -U ${POSTGRES_USER} -w -F t ${POSTGRES_DB}' > ${TARGET}/${POSTGRES_DB}_${NOW}.sql.tar
 1. echo $NOW >> biobackup.log
 1. scp ${TARGET}/${MYSQL_DATABASE}_${NOW}.sql biobackup:/backup/SEQDB &>>biobackup.log
+
+# restore with pg_restore
+
+1. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
