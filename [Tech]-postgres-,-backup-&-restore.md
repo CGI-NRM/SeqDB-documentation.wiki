@@ -1,0 +1,8 @@
+# backup with pg_dump
+1. #!/bin/bash
+1. source ../env/.env.postgres
+1. NOW=`date +"%Y-%m-%d"`
+1. TARGET=../db-backup
+1. docker exec db sh -c 'exec pg_dump -U ${POSTGRES_USER} -w -F t ${POSTGRES_DB}' > ${TARGET}/${POSTGRES_DB}_${NOW}.sql.tar
+1. echo $NOW >> biobackup.log
+1. scp ${TARGET}/${MYSQL_DATABASE}_${NOW}.sql biobackup:/backup/SEQDB &>>biobackup.log
