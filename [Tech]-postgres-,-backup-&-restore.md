@@ -1,3 +1,8 @@
+## few commands
+
+1. psql -d seqdb_prod -U brf
+2. SET search_path TO seqdb; 
+
 ## Intro
 
 pg_dump and pg_restore <p>
@@ -16,3 +21,7 @@ https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgre
 # restore with pg_restore
 
 1. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
+2. WARNING: errors ignored on restore: 6 
+3. -> (150 rows) 
+
+
