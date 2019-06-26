@@ -1,3 +1,9 @@
+## Intro
+
+pg_dump and pg_restore <p>
+https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgresql-database
+
+
 # backup with pg_dump
 1. #!/bin/bash
 1. source ../env/.env.postgres
