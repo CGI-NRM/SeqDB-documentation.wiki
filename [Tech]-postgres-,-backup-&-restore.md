@@ -6,10 +6,16 @@
 ## Intro
 
 pg_dump and pg_restore <p>
-https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgresql-database
+
+0. https://www.postgresql.org/docs/9.6/index.html
+1. https://www.postgresql.org/docs/9.6/app-pgdump.html
+2. https://www.postgresql.org/docs/9.6/app-pgrestore.html 
 
 
 # backup with pg_dump
+
+seems to dump both structure and data:
+
 1. #!/bin/bash
 1. source ../env/.env.postgres
 1. NOW=`date +"%Y-%m-%d"`
@@ -20,8 +26,10 @@ https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgre
 
 # restore with pg_restore
 
+0. docker exec -it db bash 
 1. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
 2. WARNING: errors ignored on restore: 6 
 3. -> (150 rows) 
 
+works
 
