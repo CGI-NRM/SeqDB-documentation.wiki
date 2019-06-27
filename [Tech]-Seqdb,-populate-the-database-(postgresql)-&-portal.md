@@ -97,6 +97,11 @@ http://solutions4linux.blogspot.com/2014/09/solving-no-postgresql-clusters-exist
 
 
 ## alternativ sql-file
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04
+
+1. sudo -i -u postgres
+2. psql
+
 * CREATE DATABASE seqdb_prod;
 * CREATE USER brf WITH PASSWORD 'brf';
 * \connect seqdb_prod;
