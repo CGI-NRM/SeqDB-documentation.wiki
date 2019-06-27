@@ -22,7 +22,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 | ------------- | ------------- | ------------- | ------------- |
 | 2018-03-08 | 3.28.1  | spring-boot*  | 2019-04 (image : v3.28.1b)  |
 | 2019-05-03  | 3.32-SNAPSHOT**  | switch to Postgres 9.6   | 2019-05-10 ??  |
-|2019-06-25 | 3.32  | bulk-export*** | 2019-06-25 |
+|2019-06-25 | 3.32  | - | 2019-06-25 |
 | - | -  | -  | -  |
 
 *changes in the Dockerfile
@@ -37,7 +37,6 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 2. Some part of the Public UI (not ready yet) are not working with Postgres. If I remember correctly it’s related to sorting and/or filtering by dates and coordinates.
 3. new feature, back to the orignal-template using the 'position'-column
 
-*** when exporting the excel-file does not contain the field 'common name' (position 'AA') which it had before, so it is not possible to bulk-edit that attribute
 
 # Releases seqdb.service ('seqdb-portal')
 accessible from the outside , https://seqpublic.nrm.se/ <p>
@@ -52,7 +51,6 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | 2019-06-25  | 3.32  | tested, 'arctos' is working ('bear' nor 'björn' does not work *)  | -  |
 | - | - | -  | - |
 
-* note: the ability to bulk-edit vernacular-name has been removed from the excel-file (seqdb 3.32)
 
 ***
 # Tests after each release, these are the basic test 
