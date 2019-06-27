@@ -22,7 +22,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 | ------------- | ------------- | ------------- | ------------- |
 | 2018-03-08 | 3.28.1  | spring-boot*  | 2019-04 (image : v3.28.1b)  |
 | 2019-05-03  | 3.32-SNAPSHOT**  | switch to Postgres 9.6   | 2019-05-10 ??  |
-|2019-06-25 | 3.32  | - | 2019-06-25 |
+|2019-06-25 | 3.32  | docker-img =  = IMAGE=dina/seqdb:3.32 | 2019-06-25 |
 | - | -  | -  | -  |
 
 *changes in the Dockerfile
@@ -48,7 +48,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | ------------- | ------------- | ------------- | ------------- |
 | 2019-04-16  | 3.28.1  | -  | - |
 | 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
-| 2019-06-25  | 3.32  | tested, 'arctos' is working ('bear' nor 'björn' does not work *)  | -  |
+| 2019-06-25  | 3.32  | docker-img = IMAGE=dina/seqdb_ui:3.32f   | -  |
 | - | - | -  | - |
 
 
