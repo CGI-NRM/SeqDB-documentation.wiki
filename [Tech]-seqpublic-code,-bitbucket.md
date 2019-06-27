@@ -1,4 +1,6 @@
-# fetch the artifact from : https://bitbucket.org/aafc-mbb/seqdb/downloads/ 
+# fetch the artifact from : 
+
+1. https://bitbucket.org/aafc-mbb/seqdb/downloads/ 
 seqdb.service-3.32-SNAPSHOT.war
 
 # Code
@@ -65,9 +67,9 @@ The .war file should now be in seqdb.service's target directory.<p>
 
 2. When developing the front-end application you will want to run the front-end in development mode, where the application will quickly reload any time you save a source file. To run in development mode:
 
-    cd seqdb/seqdb.service/src/main/webapp/frontend
-    npm install
-    npm start
+    1. cd seqdb/seqdb.service/src/main/webapp/frontend
+    2. npm install
+    3. npm start
 
 You will only need to run "npm install" whenever you need to fetch the front-end dependencies from npm. "npm start" will run the application and serve it from localhost:3000, but it makes back-end requests to localhost:8080, so you need to make sure that the Spring Boot app is running.
 Deployment using Java
@@ -76,14 +78,15 @@ Deployment using Java
     Create a yml config file for Spring Boot. You must provide database connection parameters. Example:
 
 # Required database config:
-spring:
-  datasource:
-    url: jdbc:mysql://localhost/seqdbweb_TRUNK?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8
-    username: mat
-    password: password
-# Optional custom port:
-server.port: 8081
+* spring:
+*   datasource:
+*     url: jdbc:mysql://localhost/seqdbweb_TRUNK?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8
+*     username: mat
+*     password: password
+* # Optional custom port:
+* server.port: 8081
 
+<p>
     Run java -jar seqdb.service-X.XX.war --spring.config.additional-location=./myconfig.yml ( Replace the filenames with your own filenames ) to run the application.
 
 
