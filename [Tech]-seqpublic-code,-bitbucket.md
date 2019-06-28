@@ -79,12 +79,12 @@ Deployment using Java
 
 # Required database config:
 * spring:
-*   datasource:
-*     url: jdbc:mysql://localhost/seqdbweb_TRUNK?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8
-*     username: mat
-*     password: password
-* # Optional custom port:
-* server.port: 8081
+   -datasource:
+     -url: jdbc:mysql://localhost/seqdbweb_TRUNK?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8
+     - username: xx
+     - password: yy
+     - Optional custom port:
+       -server.port: 8081
 
 <p>
     Run java -jar seqdb.service-X.XX.war --spring.config.additional-location=./myconfig.yml ( Replace the filenames with your own filenames ) to run the application.
