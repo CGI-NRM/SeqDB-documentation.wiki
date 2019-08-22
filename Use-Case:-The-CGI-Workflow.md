@@ -1,9 +1,16 @@
 # How to import the excel-sheet, step-by-step 
 
+## History:
+### version 3.32 , 2019-08-22
+https://seqdb.nrm.se 
+- Only accessible from within NRM-firewall
+- Big change: No predefined 'Storage Container Types' - you will have to create the 1st one (12colx8row)
+- Error 1: When pressing 'Genotypes' -> Javastack-trace 'org.hibernate.exception.SQLGrammarException: could not extract ResultSet'
+
 ## Presumption
 * You have scanned a rack with 96 viles, every rack has a unique rack-id
 * The scanner will produce [csv-file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/micronic-scanner/NRM-DNA2_0001_3000142732_20180608.csv)
-* The csv-file should be merged with sample data and meta-data from [rovbase](http://www.rovbase.se/) (a web-app to automate this step is currently being developed)
+* The csv-file should be merged with sample-data [Allele](https://en.wikipedia.org/wiki/Allele) & meta-data from [rovbase](http://www.rovbase.se/) (a web-app to automate this step is currently being developed)
 
 
 ## Before importing the Excel-sheet to SeqDB
