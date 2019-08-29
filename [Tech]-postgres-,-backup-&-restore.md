@@ -14,7 +14,9 @@ pg_dump and pg_restore <p>
 
 # backup with pg_dump
 
-seems to dump both structure and data:
+- both structure and data:
+
+**note** : a tar-file '-F -t'  AND a sql-file '-F -c'
 
 1. #!/bin/bash
 1. source ../env/.env.postgres
@@ -24,12 +26,21 @@ seems to dump both structure and data:
 1. echo $NOW >> biobackup.log
 1. scp ${TARGET}/${MYSQL_DATABASE}_${NOW}.sql biobackup:/backup/SEQDB &>>biobackup.log
 
-# restore with pg_restore
+# restore
+
+## 1) restore with pg_restore ( using tar) 
 
 0. docker exec -it db bash 
 1. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
 2. WARNING: errors ignored on restore: 6 
 3. -> (150 rows) 
+
+## 2)
+
+0. docker exec -it db bash 
+1. psql -d seqdb_prod -U brf
+2. drop schema seqdb cascade;
+3. pg_restore -h localhost -p 5432 -U brf -d seqdb_prod -v seqdb_prod_2019-08-29.sql
 
 works
 
