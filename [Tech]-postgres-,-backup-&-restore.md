@@ -28,14 +28,17 @@ pg_dump and pg_restore <p>
 
 # restore
 
-## 1) restore with pg_restore ( using tar) 
+## 1) 
+using a tar-file 
 
 0. docker exec -it db bash 
-1. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
-2. WARNING: errors ignored on restore: 6 
-3. -> (150 rows) 
+1. psql -d seqdb_prod -U brf
+2. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
+3. WARNING: errors ignored on restore: 6 
+4. -> (150 rows) 
 
 ## 2)
+using an sql-file
 
 0. docker exec -it db bash 
 1. psql -d seqdb_prod -U brf
