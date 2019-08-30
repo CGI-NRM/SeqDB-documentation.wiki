@@ -29,7 +29,7 @@ pg_dump and pg_restore <p>
 # restore
 check the name of your container ; either 'shared_db' or 'db'
 
-## 1) 
+## 1)  wip
 using a tar-file 
 
 
