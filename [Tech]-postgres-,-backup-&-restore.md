@@ -27,23 +27,25 @@ pg_dump and pg_restore <p>
 1. scp ${TARGET}/${MYSQL_DATABASE}_${NOW}.sql biobackup:/backup/SEQDB &>>biobackup.log
 
 # restore
+check the name of your container ; either 'shared_db' or 'db'
 
 ## 1) 
 using a tar-file 
 
-0. docker exec -it db bash 
-1. psql -d seqdb_prod -U brf
-2. pg_restore -U brf -C -d seqdb_prod seqdb_prod_2019-06-26.sql.tar
-3. WARNING: errors ignored on restore: 6 
-4. -> (150 rows) 
+
+0. docker cp seqdb_prod seqdb_prod_2019-06-26.sql.tar shared_db:/tmp
+1. docker exec -it shared_db bash 
+2. psql -d seqdb_prod -U brf
+3. pg_restore -U brf -C -d _seqdb_prod seqdb_prod_2019-06-26.sql.tar_
+
 
 ## 2)
 using an sql-file
 
-0. docker exec -it db bash 
-1. psql -d seqdb_prod -U brf
-2. drop schema seqdb cascade;
-3. pg_restore -h localhost -p 5432 -U brf -d seqdb_prod -v seqdb_prod_2019-08-29.sql
+0. docker cp seqdb_prod_2019-08-29.sql shared_db:/tmp
+1. docker exec -it shared_db bash 
+2. psql -d seqdb_prod -U brf
+3. drop schema seqdb cascade;
+4. pg_restore -h localhost -p 5432 -U brf -d _seqdb_prod -v seqdb_prod_2019-08-29.sql_
 
-works
 
