@@ -44,8 +44,10 @@ using an sql-file
 
 0. docker cp seqdb_prod_2019-08-29.sql shared_db:/tmp
 1. docker exec -it shared_db bash 
-2. psql -d seqdb_prod -U brf
-3. drop schema seqdb cascade;
-4. pg_restore -h localhost -p 5432 -U brf -d _seqdb_prod -v seqdb_prod_2019-08-29.sql_
+2. cd /tmp
+3. psql -d seqdb_prod -U brf and 
+4. seqdb_prod=# `drop schema seqdb cascade;`
+5. seqdb_prod=# `\q`
+5. pg_restore -h localhost -p 5432 -U brf -d seqdb_prod -v seqdb_prod_2019-08-29.sql
 
 
