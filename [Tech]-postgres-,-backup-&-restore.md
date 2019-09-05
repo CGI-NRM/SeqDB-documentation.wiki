@@ -3,6 +3,9 @@
 1. psql -d seqdb_prod -U brf
 2. SET search_path TO seqdb; 
 
+## more commands found 
+[Ingimar-gist](https://gist.github.com/Inkimar/f53348c4451074981158c655ebf02fa9)
+
 ## Intro
 
 pg_dump and pg_restore <p>
