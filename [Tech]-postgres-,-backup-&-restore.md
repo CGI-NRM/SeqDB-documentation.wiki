@@ -1,7 +1,18 @@
 ## few commands
 
+### version <= 3.32
 1. psql -d seqdb_prod -U brf
 2. SET search_path TO seqdb; 
+
+### version => 3.35
+1. psql -d seqdb_prod -U postgres
+2. SET search_path TO seqdb;
+
+list users 
+1. seqdb_prod=# \du
+
+
+
 
 ## more commands found 
 [Ingimar-gist](https://gist.github.com/Inkimar/f53348c4451074981158c655ebf02fa9)
