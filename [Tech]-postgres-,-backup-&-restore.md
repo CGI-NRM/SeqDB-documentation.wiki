@@ -8,8 +8,15 @@
 1. psql -d seqdb_prod -U postgres
 2. SET search_path TO seqdb;
 
-list users 
+list users ('Role name')
 1. seqdb_prod=# \du
+
+_result should be these 4_
+* `postgres` 
+* `seqdb_backup`
+* `seqdb_migration`
+* `seqdb_webapp`
+
 
 
 
