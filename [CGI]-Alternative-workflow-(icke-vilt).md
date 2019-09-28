@@ -1,0 +1,60 @@
+# Test the workflow in seqdb-beta
+Testing the file [CGI_II](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/workflow-cgi/workflow-alternative/example-file/CGI_II_serie_extract.xlsx) -created by Thomas&Niklas.
+1. columns in the xlsx-file should be mapped to (1) Specimen-file and (2) Sample-file
+
+## Upload to  seqdb-beta
+https://seqdb-beta.dina-web.net/login.jsp
+
+1. Mappa kolumnerna mot kolumner i någon template
+
+**Specimen** <p> 
+1. OK-specimen : NRM-CGI2 					- i kolumn = **'Group Name'**
+2. OK-Specimen : 4.1-595-2018 				- i kolumn = 'Projects'
+3. OK-Specimen : NRM-CGI-ANNAT     			- i kolumn = 'Collection Code'
+4. OK-Specimen : NRM-CGI-909090 (såkallat NRM persistent) 	- i kolumn = 'Others id' 
+5. OK-Specimen : Unio Crassus ( Prov-typ (el. sample-type) - i kolumn 'synonym'
+6. OK-Specimen : M1-MXX (sample-source)                    - i kolumn 
+
+**comments on the mapping** <p>
+
+3. 'Collection Code' -> Why ? needs to be in place  'NRM_-CGI-ANNAT' is a dummy
+4. 'Others id' -> We want a persistent NRM-ID,     : 'NRM-CGI-909090 is a dummy'
+
+kolumn som finns i specimen = 'Tissue type' och 'Extra info' 
+Sample-source	
+sample-name	
+
+
+Position	
+Tube-ID	
+Container-ID	
+NRM-ID	
+Freezer-room	
+Freezer-box	
+Freezer-postition
+
+
+2.
+prova: specimen och sample ....
+-> The files should be imported in that order; 
+(1) specimen-file
+
+(2) sample-file.
+
+
+3. Logga in på Seqdb -workflow
+3.1 fyll i SeqDB
+Skapa GROUP = NRM-CGI2 (1.a) -> DONE
+Skapa collection code = NRM-CGI-ANNAT (1.c) -> DONE
+Skapa project  = 4.1-595-2018  (1.b) -> DONE
+3.2
+Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
+klagar på -> Row #3: For input string: "M2" 
+ändrar specimen-identifier till int '22'
+fungerar nu -> 
+får in 
+-> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
+får inte in 
+-> Projects ???? 
+
+
