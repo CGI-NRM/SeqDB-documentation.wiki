@@ -1,6 +1,21 @@
 # Test the workflow in seqdb-beta
 Testing the file [CGI_II](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/workflow-cgi/workflow-alternative/example-file/CGI_II_serie_extract.xlsx) -created by Thomas&Niklas.
 1. columns in the xlsx-file should be mapped to (1) Specimen-file and (2) Sample-file
+2. there 2 tabs in the file '3000142729' and '3000142896' -> 96 rows in each tab.
+
+The columns in the xlsx-file are the following (mapping by Thomas&Ingimar) : <p>
+1. Project = 'diarienummer' such as '4.1-595-2018' 
+2. Prov-Typ(sample-type) = 'Unio Crassus'
+3. Sample-source=M1-till-M31 followed by 150-till-11 followed by 1,2 and NA
+4. Prov-Namn (sample-name)= här position A1 till H12 : **Remove this column**
+5. Position	
+6. Tube-ID	
+7. Container-ID	
+8. NRM-ID	
+9. Freezer-room	
+10. Freezer-box	
+11.Freezer-position 
+
 
 ## Upload to  seqdb-beta
 https://seqdb-beta.dina-web.net/login.jsp
