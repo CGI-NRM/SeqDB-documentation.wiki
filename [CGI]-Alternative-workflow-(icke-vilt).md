@@ -21,7 +21,7 @@ The columns in the xlsx-file are the following (mapping by Thomas&Ingimar) : <p>
 ## Upload to  seqdb-beta
 https://seqdb-beta.dina-web.net/login.jsp
 
-1. Mappa kolumnerna mot kolumner i någon av följande mallar (1) specimen eller (2) sample 
+1. Mappa kolumn mot kolumn i någon av följande mallar (1) specimen eller (2) sample 
 
 **Specimen** <p> 
 1. OK-specimen : NRM-CGI2 					- i kolumn = **'Group Name'**
@@ -36,9 +36,9 @@ https://seqdb-beta.dina-web.net/login.jsp
 3. 'Collection Code' -> Why ? needs to be in place : 'NRM_-CGI-ANNAT' is a dummy
 4. 'Others id' -> We want a persistent NRM-ID,     : 'NRM-CGI-909090 is a dummy'
 
-kolumn som finns i specimen = 'Tissue type' och 'Extra info' 
-Sample-source	
-sample-name	
+**Are these columns in the speciman-templates useful? **<p> 
+1. in the specimen-template we have the following columns 'Tissue type' och 'Extra info' 
+
 
 
 Position	
