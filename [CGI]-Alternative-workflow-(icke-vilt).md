@@ -8,14 +8,15 @@ The columns in the xlsx-file are the following (mapping by Thomas&Ingimar) : <p>
 2. Prov-Typ(sample-type) = 'Unio Crassus'
 3. Sample-source=M1-till-M31 followed by 150-till-11 followed by 1,2 and NA
 4. Prov-Namn (sample-name)= här position A1 till H12 : **Remove this column**
-5. Position	
-6. Tube-ID	
-7. Container-ID	
-8. NRM-ID	
-9. Freezer-room	
-10. Freezer-box	
-11.Freezer-position 
+5. **Position** -> from the scanner -> put in the '**sample**'-template
+6. **Tube-ID**  -> from the scanner -> put in the '**sample**'-template
+7. **Container-ID** -> from the scanner -> put in the '**sample**'-template
+8. NRM-ID -> generate an unique identifier, unique for every vile
+9. Freezer-room -> in the 'x'-template
+10. Freezer-box -> 	in the 'x'-template
+11.Freezer-position -> 2d-position ->  in the 'x'-template 
 
+***
 
 ## Upload to  seqdb-beta
 https://seqdb-beta.dina-web.net/login.jsp
