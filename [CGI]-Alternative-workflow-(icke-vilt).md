@@ -63,9 +63,8 @@ https://seqdb-beta.dina-web.net/login.jsp
 6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
 7. klagar på -> Row #3: For input string: "M2" 
 8. ändrar specimen-identifier till int '22'
-9. fungerar nu -> 
-10. får in 
-11. -> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
+9. fungerar nu -> får in 
+10. -> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
 får inte in 
 -> Projects ???? 
 
