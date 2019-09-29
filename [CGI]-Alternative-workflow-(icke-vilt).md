@@ -28,7 +28,7 @@ https://seqdb-beta.dina-web.net/login.jsp
 2. OK-Specimen : 4.1-595-2018 				       - i kolumn = 'Projects'
 3. OK-Specimen : NRM-CGI-ANNAT     			       - i kolumn = 'Collection Code'
 4. OK-Specimen : NRM-CGI-909090 (såkallat NRM persistent) 	- i kolumn = 'Others id' 
-5. OK-Specimen : Unio Crassus ( Prov-typ (el. sample-type)    - i kolumn 'synonym'
+5. OK-Specimen : Unio Crassus (Prov-typ (el. sample-type))    - i kolumn 'synonym'
 6. OK-Specimen : M1-MXX (sample-source)                       - i kolumn 
 
 **comments on the mapping** <p>
