@@ -24,12 +24,12 @@ https://seqdb-beta.dina-web.net/login.jsp
 1. Mappa kolumn mot kolumn i någon av följande mallar (1) specimen eller (2) sample 
 
 **Specimen** <p> 
-1. OK-specimen : NRM-CGI2 					- i kolumn = **'Group Name'**
-2. OK-Specimen : 4.1-595-2018 				- i kolumn = 'Projects'
-3. OK-Specimen : NRM-CGI-ANNAT     			- i kolumn = 'Collection Code'
+1. OK-specimen : NRM-CGI2 					       - i kolumn = **'Group Name'**
+2. OK-Specimen : 4.1-595-2018 				       - i kolumn = 'Projects'
+3. OK-Specimen : NRM-CGI-ANNAT     			       - i kolumn = 'Collection Code'
 4. OK-Specimen : NRM-CGI-909090 (såkallat NRM persistent) 	- i kolumn = 'Others id' 
-5. OK-Specimen : Unio Crassus ( Prov-typ (el. sample-type) - i kolumn 'synonym'
-6. OK-Specimen : M1-MXX (sample-source)                    - i kolumn 
+5. OK-Specimen : Unio Crassus ( Prov-typ (el. sample-type)    - i kolumn 'synonym'
+6. OK-Specimen : M1-MXX (sample-source)                       - i kolumn 
 
 **comments on the mapping** <p>
 
@@ -39,15 +39,15 @@ https://seqdb-beta.dina-web.net/login.jsp
 **Are these columns in the speciman-templates useful? **<p> 
 1. in the specimen-template we have the following columns 'Tissue type' och 'Extra info' 
 
+**Sample** <p> 
 
-
-Position	
-Tube-ID	
-Container-ID	
-NRM-ID	
-Freezer-room	
-Freezer-box	
-Freezer-postition
+1. Position	
+2. Tube-ID	
+3. Container-ID	
+4. NRM-ID	
+5. Freezer-room	
+6. Freezer-box	
+7. Freezer-postition
 
 
 2.
