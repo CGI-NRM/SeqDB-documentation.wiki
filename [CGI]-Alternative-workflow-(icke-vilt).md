@@ -36,7 +36,7 @@ https://seqdb-beta.dina-web.net/login.jsp
 3. 'Collection Code' -> Why ? needs to be in place : 'NRM_-CGI-ANNAT' is a dummy
 4. 'Others id' -> We want a persistent NRM-ID,     : 'NRM-CGI-909090 is a dummy'
 
-**Are these columns in the speciman-templates useful? **<p> 
+**Are these columns in the speciman-templates useful?**<p> 
 1. in the specimen-template we have the following columns 'Tissue type' och 'Extra info' 
 
 **Sample** Testing the following mapping. <p> 
@@ -49,27 +49,23 @@ https://seqdb-beta.dina-web.net/login.jsp
 6. Freezer-box	
 7. Freezer-postition
 
-
-
 **prova: specimen och sample**
 -> The files should be imported in that order; 
-(1) specimen-file
+1. specimen-file
+2. sample-file.
 
-(2) sample-file.
-
-
-3. Logga in på Seqdb -workflow
-3.1 fyll i SeqDB
-Skapa GROUP = NRM-CGI2 (1.a) -> DONE
-Skapa collection code = NRM-CGI-ANNAT (1.c) -> DONE
-Skapa project  = 4.1-595-2018  (1.b) -> DONE
-3.2
-Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
-klagar på -> Row #3: For input string: "M2" 
-ändrar specimen-identifier till int '22'
-fungerar nu -> 
-får in 
--> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
+## Testing: 
+1. Logga in på Seqdb -workflow
+2. fyll i SeqDB
+3. Skapa GROUP = NRM-CGI2 (1.a) -> DONE
+4. Skapa collection code = NRM-CGI-ANNAT (1.c) -> DONE
+5. Skapa project  = 4.1-595-2018  (1.b) -> DONE
+6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
+7. klagar på -> Row #3: For input string: "M2" 
+8. ändrar specimen-identifier till int '22'
+9. fungerar nu -> 
+10. får in 
+11. -> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
 får inte in 
 -> Projects ???? 
 
