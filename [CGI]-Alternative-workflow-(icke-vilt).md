@@ -50,8 +50,8 @@ https://seqdb-beta.dina-web.net/login.jsp
 7. Freezer-postition
 
 
-2.
-prova: specimen och sample ....
+
+**prova: specimen och sample**
 -> The files should be imported in that order; 
 (1) specimen-file
 
