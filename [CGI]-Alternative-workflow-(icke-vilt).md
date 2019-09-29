@@ -78,3 +78,9 @@ https://seqdb-beta.dina-web.net/login.jsp
 5. ~~Skapa project~~ 
 6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
 7. OBS: Ändrar specimen-identifier till int '22'
+
+## Testing C:
+1. using the templates from DNA - /home/ingimar/Documents/seqdb/2019-00-27_CGI_Thomas-Niclas/mallar/CGI-test_söndag 
+2. finetune this example
+3. Q: where to store diarienummer, project is not working.
+4. exporting from sample or specimen is not working: @TODO mail AAFC
