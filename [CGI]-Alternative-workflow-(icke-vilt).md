@@ -65,8 +65,7 @@ https://seqdb-beta.dina-web.net/login.jsp
 8. ändrar specimen-identifier till int '22'
 9. fungerar nu -> får in 
 
--> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
-får inte in 
--> Projects ???? 
+**sammanfattning av importen av specimen-mallen** <p>
+-> group-name = nrm_CGI2, Collection Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).får inte in  -> Projects ???? 
 
 
