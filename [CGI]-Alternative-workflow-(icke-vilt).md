@@ -74,7 +74,7 @@ https://seqdb-beta.dina-web.net/login.jsp
 1. Logga in på Seqdb -workflow
 2. fyll i SeqDB
 3. Skapa GROUP = NRM-CGI2  -> DONE
-4. Skapa 'Collection Code' = **4.1-595-2018** -> DONE
+4. Skapa 'Collection Code' = **4.1-595-2018** -> **EJ Möjligt, får inte vara siffror.**
 5. ~~Skapa project~~ 
 6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
 7. OBS: Ändrar specimen-identifier till int '22'
