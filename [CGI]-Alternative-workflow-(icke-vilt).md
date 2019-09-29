@@ -54,7 +54,7 @@ https://seqdb-beta.dina-web.net/login.jsp
 1. specimen-file
 2. sample-file.
 
-## Testing: 
+## Testing the specimen 
 1. Logga in på Seqdb -workflow
 2. fyll i SeqDB
 3. Skapa GROUP = NRM-CGI2 (1.a) -> DONE
@@ -64,7 +64,8 @@ https://seqdb-beta.dina-web.net/login.jsp
 7. klagar på -> Row #3: For input string: "M2" 
 8. ändrar specimen-identifier till int '22'
 9. fungerar nu -> får in 
-10. -> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
+
+-> group-name = nrm_CGI2, Colelction Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).
 får inte in 
 -> Projects ???? 
 
