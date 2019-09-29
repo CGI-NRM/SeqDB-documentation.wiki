@@ -54,12 +54,12 @@ https://seqdb-beta.dina-web.net/login.jsp
 1. specimen-file
 2. sample-file.
 
-## Testing the specimen 
+## Test A :  Specimen-template 
 1. Logga in på Seqdb -workflow
 2. fyll i SeqDB
-3. Skapa GROUP = NRM-CGI2 (1.a) -> DONE
-4. Skapa collection code = NRM-CGI-ANNAT (1.c) -> DONE
-5. Skapa project  = 4.1-595-2018  (1.b) -> DONE
+3. Skapa GROUP = NRM-CGI2  -> DONE
+4. Skapa collection code = NRM-CGI-ANNAT  -> DONE
+5. Skapa project  = 4.1-595-2018   -> DONE
 6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
 7. klagar på -> Row #3: For input string: "M2" 
 8. ändrar specimen-identifier till int '22'
@@ -69,3 +69,12 @@ https://seqdb-beta.dina-web.net/login.jsp
 -> group-name = nrm_CGI2, Collection Code = NRM-CGI-ANNAT, Specimen Identifier = 22, sub id = 2 (löpnummer är det tänkt), Other ids = NRM-CGI-909090 (såsom persistent nummer).får inte in  -> Projects ???? 
 
 
+## Test B :  Specimen-template 
+
+1. Logga in på Seqdb -workflow
+2. fyll i SeqDB
+3. Skapa GROUP = NRM-CGI2  -> DONE
+4. Skapa 'Collection Code' = **4.1-595-2018** -> DONE
+5. ~~Skapa project~~ 
+6. Försök importera filen 'Specimen-test_a.xlsx'  -> https://seqdb-beta.dina-web.net/linkImporter.html 
+7. OBS: Ändrar specimen-identifier till int '22'
