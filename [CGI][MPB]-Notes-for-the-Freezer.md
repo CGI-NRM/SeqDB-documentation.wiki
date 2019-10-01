@@ -5,7 +5,7 @@
 * X=11,12,13 ; Y= 21,22,23,24,25,26,27,28,29
 
 **The BOX with 27 racks** <p>
-If a rack is placed in position (X,Y)=(11,29) then it is in **'The top left corner'**
+If a rack is placed in position (X,Y)=(11,21) then it is in **'The bottom left corner'**
 If box is seen from above and front is at the bottom
 
 | :---:   | :---:   |:---:    | 
