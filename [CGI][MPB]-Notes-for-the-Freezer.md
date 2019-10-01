@@ -19,7 +19,7 @@ If box is seen from above and front is at the bottom
 | (11,23)     | (12,23)     | (13,23)     |
 | (11,22)     | (12,22)     | (13,22)     |
 | (11,21)     | (12,21)     | (13,21)     |
-|Front of box with box-ID
+Front of box with box-ID
 
 
 
