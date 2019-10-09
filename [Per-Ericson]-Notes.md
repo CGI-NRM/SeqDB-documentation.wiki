@@ -7,5 +7,5 @@
 4. (A) varje rum har ett nummer, (B) varje frys har ett nummer, (C) varje hylla har ett nummer, (D) varje 'låda' har ett nummer, varje låda innehåller x-antal provrör (E) varje provrör har en 'kod' 
 
 ***
-Begrepp <p>
-[Use Case](https://en.wikipedia.org/wiki/Use_case)
+**Begrepp** <p>
+Eng: [Use Case](https://en.wikipedia.org/wiki/Use_case) , Svenska [Användningsfall](https://sv.wikipedia.org/wiki/Anv%C3%A4ndningsfall)
