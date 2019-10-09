@@ -1,4 +1,6 @@
-2019-10-08
+# Möten
+* Första mötet : 2019-10-08
+* Andra mötet : 2019-xx-xx
 
 # Use Case För Per Ercison
 1. Prover, både egna (NRM) och inlånade (andras) -> Excel-filen från Per, prefix NRM tillhör NRM -  urskiljer
