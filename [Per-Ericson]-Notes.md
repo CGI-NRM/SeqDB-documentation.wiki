@@ -2,7 +2,7 @@
 * Första mötet : 2019-10-08
 * Andra mötet : 2019-xx-xx
 
-# Use Case För Per Ercison
+# Use Case För Per Ericson
 1. Prover, både egna (NRM) och inlånade (andras) -> Excel-filen från Per, prefix NRM tillhör NRM -  urskiljer
 2. Kunna se i seqdb vilka är de egna och vilka är inlånade.
 3. x-antal frysar i 2-3 rum : 
