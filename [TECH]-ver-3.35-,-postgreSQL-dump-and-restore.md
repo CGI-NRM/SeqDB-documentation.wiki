@@ -13,4 +13,5 @@ database is seqdb_prod
 2. pg_dump seqdb_prod > seqdb_prod-20191025.sql 
 
 # restore
-psql dbname < infile
+1. psql dbname < infile
+2. psql seqdb_prod < seqdb_prod-20191025.sql 
