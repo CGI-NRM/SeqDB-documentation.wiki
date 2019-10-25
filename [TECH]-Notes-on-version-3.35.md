@@ -15,6 +15,17 @@ Notes on Volumes in the current docker-compose file:
 # Note on restart:
 * In the docker-compose file you will see that there is an import-sample-account argument. 
 * This should only be used on the initial start of the app to add the Admin and User accounts. 
+
+
+
+# postgres
+
+1. version => 3.35
+
+1. psql -d seqdb_prod -U postgres
+1. SET search_path TO seqdb;
+
+
 * Once you have the database with persistent storage (you give it a Volume) just remove the argument form the docker-compose (the seqdb-api is more lenient with that but seqdb itself will complaint that Admin already exist).
  
 # credentials
