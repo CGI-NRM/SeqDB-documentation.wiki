@@ -1,10 +1,7 @@
 # intro
 https://www.postgresql.org/docs/9.1/backup-dump.html
 
-1. psql -d seqdb_prod -U postgres
-2. SET search_path TO seqdb;
-
-database is seqdb_prod
+**database is seqdb_prod**
 
 
 # dump from prod
@@ -20,3 +17,7 @@ database is seqdb_prod
 
 ## restore, verify
 
+0. docker exec -it shared_db bash
+1. psql -d seqdb_prod -U postgres
+2. SET search_path TO seqdb;
+3. select * from accounts;
