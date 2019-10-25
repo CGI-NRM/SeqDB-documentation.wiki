@@ -20,4 +20,11 @@ https://www.postgresql.org/docs/9.1/backup-dump.html
 0. docker exec -it shared_db bash
 1. psql -d seqdb_prod -U postgres
 2. SET search_path TO seqdb;
-3. select * from accounts;
+3. select * from accounts; NOT-OK
+
+# start with org docker-compose.yml, then restart with edited docker-compose.yml
+
+1. add user
+2. add account
+3. add group -> 'NRM-CGI' -> all 'rights'
+4. add specimen collection -> 
