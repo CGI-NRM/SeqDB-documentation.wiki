@@ -7,11 +7,16 @@ https://www.postgresql.org/docs/9.1/backup-dump.html
 database is seqdb_prod
 
 
-# dump
+# dump from prod
 
-1. pg_dump -U <user>  dbname > outfile
-2. pg_dump seqdb_prod > seqdb_prod-20191025.sql 
+1. pg_dump -U <user>  'dbname' > outfile
+2. pg_dump -U postgres seqdb_prod > seqdb_prod-20191025.sql 
 
-# restore
-1. psql dbname < infile
-2. psql seqdb_prod < seqdb_prod-20191025.sql 
+# restore : 
+
+## restore, import to test
+1. psql -U <user>  'dbname' < infile
+2. psql  -U postgres seqdb_prod < seqdb_prod-20191025.sql 
+
+## restore, verify
+
