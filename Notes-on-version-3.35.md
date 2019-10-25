@@ -17,4 +17,6 @@ Notes on Volumes in the current docker-compose file:
 * This should only be used on the initial start of the app to add the Admin and User accounts. 
 * Once you have the database with persistent storage (you give it a Volume) just remove the argument form the docker-compose (the seqdb-api is more lenient with that but seqdb itself will complaint that Admin already exist).
  
-It should be easier for everybody from here.
+# credentials
+
+see the .env.postgres
