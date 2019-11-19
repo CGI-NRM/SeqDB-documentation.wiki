@@ -1,3 +1,5 @@
+Check mail from ch, from 2019-10-01 <p> 
+
 Instructions:
 1. Download the Docker image from BitBucket https://bitbucket.org/aafc-mbb/seqdb/downloads/seqdb_img_3_35.tar
 2. Run docker load -i <path to image tar file>
