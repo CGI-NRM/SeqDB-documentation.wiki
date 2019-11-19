@@ -1,5 +1,8 @@
 # Guides
 
+## Releases
+- **[[Releases]]**
+
 ## CGI
 - **[[An Introduction to CGI]]**
 - **[[Use Case: The CGI Workflow]]** - Workflow for CGI
