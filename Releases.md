@@ -18,12 +18,13 @@ https://bitbucket.org/aafc-mbb/seqdb/src/master/
 only accessible from inside NRM <p>
 images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb 
 
-| Date  | Version | information  | in production |
-| ------------- | ------------- | ------------- | ------------- |
-| 2018-03-08 | 3.28.1  | spring-boot*  | 2019-04 (image : v3.28.1b)  |
+| Date  | Version | information  | in production | in test | 
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| 2018-03-08  | 3.28.1  | spring-boot*  | 2019-04 (image : v3.28.1b)  |
 | 2019-05-03  | 3.32-SNAPSHOT**  | switch to Postgres 9.6   | 2019-05-10 ??  |
-|2019-06-25 | 3.32  | docker-img =  = IMAGE=dina/seqdb:3.32 | 2019-06-25 |
-| - | -  | -  | -  |
+| 2019-06-25  | 3.32  | docker-img =  = IMAGE=dina/seqdb:3.32 | 2019-06-25 |
+| 2019-09-05  | 3.35  | docker-tar  | YES | YES | 
+| 2019-10-01  | 3.35.1  | docker-tar  | NO | NO 
 
 *changes in the Dockerfile
 
@@ -49,7 +50,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 | 2019-04-16  | 3.28.1  | -  | - |
 | 2019-05-03  | 3.32-SNAPSHOT  | -  | 2019-05-10 ??  |
 | 2019-06-25  | 3.32  | docker-img = IMAGE=dina/seqdb_ui:3.32f   | -  |
-| - | - | -  | - |
+
 
 
 ***
