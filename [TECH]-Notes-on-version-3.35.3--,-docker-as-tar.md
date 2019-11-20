@@ -16,6 +16,8 @@ Notes on Volumes in the current docker-compose file:
 * In the docker-compose file you will see that there is an import-sample-account argument. 
 * This should only be used on the initial start of the app to add the Admin and User accounts. 
 
+comment out this line in the 'seqdb'-section:
+`import-sample-accounts: "true"`
 
 
 # postgres
