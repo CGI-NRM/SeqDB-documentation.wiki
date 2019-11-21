@@ -20,7 +20,7 @@ https://www.postgresql.org/docs/9.1/backup-dump.html
 0. docker exec -it shared_db bash
 1. psql -d seqdb_prod -U postgres
 2. SET search_path TO seqdb;
-3. select * from seqdb.accounts or 3. select * from accounts
+3. select * from seqdb.accounts or (select * from accounts , works if search_path is correct)
 
 
 
