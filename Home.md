@@ -1,6 +1,6 @@
 # Guides
 
-## Releases
+## Releases PROD and TEST
 - **[[Releases]]**
 
 ## CGI
@@ -32,10 +32,6 @@ Common setting for both CGI and the DNA-LAB
 
 - **[[Notes on the PublicUI]]** SeqDB Portal
 
-***
-## Releases
-
-**[[Releases]]**  Releases dates for seqdb and seqdb-portal
 
 ***
 ## Questions from the teams
@@ -47,5 +43,9 @@ Common setting for both CGI and the DNA-LAB
 ### CGI
 
 - **[[Question: CGI [20190502] ]]** 
+
+## psql tips and tricks
+
+- **[[ [TECH] ver 3.35: postgreSQL dump and restore]]** dump&restore
 
 
