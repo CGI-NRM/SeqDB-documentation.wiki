@@ -1,4 +1,4 @@
-Drop the database before importing.
+# Case-1 : Drop the database before importing.
 
 1. root@f8d079b388c2:/tmp# `psql -U postgres`
 2. postgres=# `drop database seqdb_prod;`
