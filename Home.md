@@ -47,5 +47,6 @@ Common setting for both CGI and the DNA-LAB
 ## psql tips and tricks
 
 - **[[ [TECH] ver 3.35: postgreSQL dump and restore]]** dump&restore
+- **[[ [TECH] psql , some commands for postgresql]]** psql-commands
 
 
