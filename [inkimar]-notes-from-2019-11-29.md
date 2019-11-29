@@ -20,22 +20,23 @@
 1. Institution Code (column CH) ex : 'NRM' 
 2. Permanent Collection Code (column CI) ex : '=$D3' (löpande 'formel', kopiera 'other id')
 
-## Sample-xls
+## Sample-xls (example from DARIOs file)
 
-1. A) Sample Group :
-2. B) Sample Name
-3. C) Version
-4. D) Extraction Date (YYY/MM/DD)
+1. A) Sample Group : DNA-LAB
+2. B) Sample Name :  BISE001-07/BISE002-07 etc
+3. C) Version :  'auto'
+4. D) Extraction Date (YYY/MM/DD) EMPTY
 5. AJ) Collection Code Group, ex: DNA-LAB
 6. AK) Collection Code , ex: NRM-ZOO
-7. AL) Specimen Source 
+7. AL) Specimen Source , ex 'S* ( S for Specimen, MS for Mixed Specimen)
 8. AM) (LINK) Specimen or Mixed Specimen Identifier (ex 100,101)
-9. AN) (LINK) SUB id (matching Specimen Sub Id) (ex: A1,A2)
+9. AN) (LINK) SUB ID (matching Specimen Sub Id) (ex: A1,A2)
 10. AP) Container Group , ex: DNA-LAB
 
 Scanner-fields
-11. Container Name ex: '3000142933'
-12. Well Row ex: 'A'
-13. well Column ex: '1'
-14. Tube ID ex: '4025804270' 
+11. AQ) Container Name ex: '30001'
+12. AR) Well Row ex: 'A'
+13. AS) well Column ex: '1'
+14. ?? O) Tube ID ex: '4025804270' (QR-KODEN)
+
 15. Specimen Replicate Version : ex 'A'
