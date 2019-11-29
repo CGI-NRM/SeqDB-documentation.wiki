@@ -16,3 +16,9 @@
 ## GROUPS
 
 1. DNA-LAB
+
+
+## TECH
+
+1. docker-compose -f docker-compose.tools.yml down --remove-orphans
+ 
