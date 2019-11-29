@@ -8,3 +8,7 @@
 4. petter
 5. paulina
 6. ingimar
+
+## specimen collections
+1. NRM-ZOO
+2. NRM-BOT
