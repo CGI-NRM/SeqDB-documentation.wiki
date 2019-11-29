@@ -8,6 +8,10 @@ here are  the docker-projects
 Images are pushed to docker-hub <p>
 SSL-cert, relying on the *.nrm.se cert
 
+# Info 3.35 and higher
+AAFC release tar-files with the images <p>
+to build an image on your machine Run `docker load -i <path-to-image.tar file>`
+
 ## Additional information
 documentation on the tech-stack <p>
 
