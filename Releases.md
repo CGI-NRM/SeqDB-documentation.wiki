@@ -59,7 +59,10 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui
 
 
 ***
-# Tests after each release, these are the basic test 
+# Tests after each release
+
+##  these are the basic test 
+
 
 ## Additional tests 
 1. are there any new features ?
