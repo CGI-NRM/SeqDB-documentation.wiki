@@ -1,6 +1,6 @@
-# users
+# LAB
 
-## users DNA-lab
+## accounts & users DNA-lab
 
 1. martin
 2. bodil
@@ -12,3 +12,7 @@
 ## specimen collections
 1. NRM-ZOO
 2. NRM-BOT
+
+## GROUPS
+
+1. DNA-LAB
