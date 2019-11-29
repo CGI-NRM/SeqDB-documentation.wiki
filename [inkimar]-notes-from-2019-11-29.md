@@ -1,5 +1,11 @@
 # Excel-files : minimum fields for DNA-Lab
 
+## Pre
+
+**Containers** 
+1. container types : ex -> Micronic96/Micronic96 ( 12 columns, 8 rows)
+2. Storage containers : container : 30001 (exempel-test)
+
 ## Specimen-xls
 
 **Minimum fields**
