@@ -10,8 +10,8 @@
 
 **Minimum fields**
 1. Collection Code (*) - ex : 'NRM-ZOO'
-2. Specimen Identifier (*) Numeric only - ex '99'
-3. Sub Id (additional names or codes alternately used to identify the specimen) - ex: '1' eller 'A1-H12'
+2. (LINK) Specimen Identifier (*) Numeric only - ex '99'
+3. (LINK) Sub Id (additional names or codes alternately used to identify the specimen) - ex: '1' eller 'A1-H12'
 4. Other IDs (additional names or codes alternately used to identify the specimen) - ( museum id ) ex: 'NRM956269'
 5. Genus - ex: 'Bubo'
 6. Species -ex: 'bubo'
@@ -26,12 +26,12 @@
 2. B) Sample Name
 3. C) Version
 4. D) Extraction Date (YYY/MM/DD)
-5. E) Collection Code Group
-6. F) Collection Code
-7. G) Specimen Source 
-8. H) Specimen or Mixed Specimen Identifier
-9. I) SUB id (matching Specimen Sub Id)
-10. J) Container Group , ex: NRM-DNA
+5. AJ) Collection Code Group, ex: DNA-LAB
+6. AK) Collection Code , ex: NRM-ZOO
+7. AL) Specimen Source 
+8. AM) (LINK) Specimen or Mixed Specimen Identifier (ex 100,101)
+9. AN) (LINK) SUB id (matching Specimen Sub Id) (ex: A1,A2)
+10. AP) Container Group , ex: DNA-LAB
 
 Scanner-fields
 11. Container Name ex: '3000142933'
