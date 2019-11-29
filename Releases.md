@@ -18,7 +18,7 @@ documentation on the tech-stack <p>
 https://bitbucket.org/aafc-mbb/seqdb/src/master/ 
 
 
-# Releases seqdb.web ('seqdb')
+# Releases 'seqdb'
 only accessible from inside NRM <p>
 images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb 
 
@@ -44,7 +44,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 3. new feature, back to the orignal-template using the 'position'-column
 
 
-# Releases seqdb.service ('seqdb-portal')
+# Releases 'seqdb-portal'
 accessible from the outside , https://seqpublic.nrm.se/ <p>
 using the seqdb-database : coordinates , use of WGS84 (needs to be transformed) <p>
 images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb_ui 
