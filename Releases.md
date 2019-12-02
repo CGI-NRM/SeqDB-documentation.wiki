@@ -29,7 +29,7 @@ images: https://cloud.docker.com/u/dina/repository/docker/dina/seqdb
 | 2019-06-25  | 3.32  | docker-img =  = IMAGE=dina/seqdb:3.32 | 2019-06-25 | - |
 | 2019-09-05  | 3.35  | docker-tar  | YES | YES | - |
 | 2019-10-01  | 3.35.3  | docker-tar  | NO | YES | - |
-| 2019-11-28 | 3.38-SNAPSHOT  | docker-tar  | NO | NO | 2019-11-29 |
+| 2019-11-28 | 3.37-SNAPSHOT  | docker-tar  | 2019-12-02 | 2019-11-29 | 2019-11-29 |
 
 *changes in the Dockerfile
 
