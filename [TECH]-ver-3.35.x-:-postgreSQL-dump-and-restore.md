@@ -39,6 +39,9 @@ proof-of-concept
 **(B) restore**
  Syntax : psql -U <user>  'dbname' < infile
 
+0. drop schema seqdb cascade;
+1. psql  -U postgres -d seqdb_prod < seqdb_prod_2019-11-20.sql 
+
 1. docker cp seqdb_prod_2019-11-20.sql shared_db:/tmp  
 2. docker exec -it shared_db bash 
 3. cd /tmp
