@@ -30,3 +30,18 @@ exporerar 'comma'-separerat.
 
 ## Scanner och Makro
 - titta närmare på
+
+## skräddarsy mallar.
+
+### WIP Specimen
+1. Collection Code
+2. Specimen Identifier
+3. Sub ID
+4. Other ID:s
+5. Genus
+6. Species
+7. Permanent Collection Code
+8. Project Tags
+
+
+### WIP Sample
