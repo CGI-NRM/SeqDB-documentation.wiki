@@ -24,6 +24,7 @@ seqdb_prod=# \dt
 
 ***
 
-1. psql -U postgres seqdb_prod
-2. select collectioninfoid, city, decimallatitude, decimallongitude from collectioninfos;
-3. seqdb_prod=# \d collectioninfos;
+1. `psql -U postgres seqdb_prod`
+2. seqdb_prod=# `SET search_path TO seqdb;`
+3. seqdb_prod=# `select collectioninfoid, city, decimallatitude, decimallongitude from collectioninfos;`
+4. seqdb_prod=#  `seqdb_prod=# \d collectioninfos;`
