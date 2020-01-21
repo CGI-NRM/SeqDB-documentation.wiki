@@ -10,3 +10,15 @@
 8. postgres=# `select * from accounts;`
 
 
+***
+
+1. psql -U postgres seqdb_prod
+2. seqdb_prod=# SET search_path TO seqdb;
+```
+SET
+seqdb_prod=# \dt
+                      List of relations
+ Schema |           Name            | Type  |      Owner
+
+```
+
