@@ -22,3 +22,8 @@ seqdb_prod=# \dt
 
 ```
 
+***
+
+1. psql -U postgres seqdb_prod
+2. select collectioninfoid, city, decimallatitude, decimallongitude from collectioninfos;
+3. seqdb_prod=# \d collectioninfos;
