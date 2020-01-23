@@ -1,12 +1,14 @@
 # History of this page
 
-| Date          | Name          | changes  |
-| ------------- |:-------------:| -----:|
-| 2020-01-23    | Ingimar       | derived from use-case 1|
-|               |               |    |
-|               |               |     |
+| Date          | SeqDB-version           | changes  | name |
+| ------------- |:-------------:| -----:| -----:|
+| 2020-01-23    | 3.37-SNAPSHOT       | derived from use-case 1| Ingimar E|
+|               |               |    ||
+|               |               |     || 
 
 ***
+
+
 # Step-by-Step on how to Import to SeqDB
 Import is done through 2 Excel-files
 
@@ -25,7 +27,7 @@ Adding staff and _linking_ that staff to an account (3 types of Account: 'Admin'
 for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
 
 ### Storage
-**Storage**
+
 
 1. Import is done via Excel-templates
 2. You always need to install 2 excel-files in a specific order
