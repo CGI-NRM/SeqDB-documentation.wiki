@@ -9,7 +9,7 @@
 ***
 
 # Constraints
-1. You need to have an Account to be able to use the system.
+1. You must have an Account to be able to use the system.
 2. The system can only be used within the NRM-network.
 
 # Step-by-Step on how to Import to SeqDB
@@ -75,7 +75,7 @@ Fill in the minimum content, some fields are mandatory <p>
 4. Browse for the Spreadsheet
 5. press the 'Submit'-button
 
-## 1: Sample-file
+## 2: Sample-file
 1. Select Importer, Choose **'Sample'** in the drop-down list
 2. No-Group is needed
 4. Browse for the Spreadsheet
