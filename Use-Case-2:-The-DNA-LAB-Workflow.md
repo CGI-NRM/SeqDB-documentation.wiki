@@ -98,7 +98,14 @@ Fill in the minimum content, some fields are mandatory <p>
 # Templates
 
 ## Specimen-Template
+Using the 'Dario'-example from the DNA-lab
+
 Mandatory-fields:
 1. Collection Code
+2. Specimen ID ( a unique identifier, only 'Integers' are allowed)
+3. Sub ID (an identifier, alphanumeric characters are allowed)
+4. Other IDs
+5. Genus and Species
+6. Permanent collection (Used by the DNA-Lab to link to a voucher-ID)
 
 ## Sample-Template
