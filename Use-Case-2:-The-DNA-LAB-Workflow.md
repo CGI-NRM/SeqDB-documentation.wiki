@@ -58,6 +58,13 @@ Container Name equals to the rack-id (code expressed in a number and a barcode, 
 2. Mandatory-fields = 'Group','Container name' (Fill by order of 'Row')
 3. Mandatory-fields = link to a 'Container Type'
 
+### Additional Configuration
+
+### To use 'Project Tag' >
+If you would like to use the 'Project Tags' then you need to create a 'Project' before importing. <p>
+
+***
+
 ***
 
 # Import
