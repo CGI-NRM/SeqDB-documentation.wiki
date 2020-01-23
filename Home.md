@@ -9,7 +9,7 @@
 
 ## DNA-LAB
 - **[[An Introduction to the DNA-LAB]]**
-- **[[Use Case: The DNA-LAB Workflow]]** - Workflow for the DNA-LAB
+- **[[Use Case 1: The DNA-LAB Workflow]]** - Workflow for the DNA-LAB
 - **[[Use Case 2: The DNA LAB Workflow]]** - detailed Workflow for the DNA-LAB (IBA-project?)
 - **[[Use Case: Batch Update of Specimen]]** Batch Update of Specimens
 - **[[PCR primers]]** Watch this space
