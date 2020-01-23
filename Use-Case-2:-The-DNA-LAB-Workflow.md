@@ -102,10 +102,28 @@ Using the [Dario-example](https://github.com/CGI-NRM/SeqDB-documentation/tree/ma
 
 Mandatory-fields:
 1. Collection Code
-2. Specimen ID ( a unique identifier, only 'Integers' are allowed)
+2. Specimen ID (a unique identifier, only 'Integers' are allowed)
 3. Sub ID (an identifier, alphanumeric characters are allowed)
 4. Other IDs
 5. Genus and Species
 6. Permanent collection (Used by the DNA-Lab to link to a voucher-ID)
 
 ## Sample-Template
+This file contains the rack-ID and the vile position within the rack. <p>
+The information about the rack : 'Container Name', 'Tube Id' and Position is resulting from the scanner. <p>
+Rest of the data is linkage-information, for linking to the specimen-file.
+
+1. (A) 'Sample _Group_ Name' (which equals to 'Group')
+2. (B) 'Sample Name'
+3. (C) 'Version' (set to 'auto')
+4. (D) 'Collection Code _Group_'(which equals to 'Group' - set Excel to 'formula')
+5. (E) 'Collection Code'
+6. (F) 'Specimen Source Type , Write S for Specimen or MS for Mixed Specimen'  
+7. (G) **NOTE:** 'Specimen or Mixed Specimen Identifier (links to 'Specimen ID' in the Specimen-file)
+8. (H) **NOTE:** 'Sub ID' (links to 'Sub ID' in the Specimen-file)
+10. (I) 'Container _Group_ Name'
+11. (J) 'Container Name' (the identifier of the container)
+12. (K) 'Tube 
+13. (L) 'Position' (position in the rack; Syntax ex. 'A1' -> ranging from A1 to H12)
+13. (
+
