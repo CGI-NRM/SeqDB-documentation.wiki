@@ -23,8 +23,13 @@ See : 'Administration','Groups','Storage'
 ### Administration -> People and Account
 Adding staff and _linking_ that staff to an account (3 types of Account: 'Admin'/'User' and 'Guest')
 
-1. **People**: Add Users -> mandatory-fields are = 'First Name' & 'Last Name'
-2. **Account**: Add Account -> mandatory-fields are = 'Account Name', Password, expiry-date and link-to-User
+#### People
+1. press 'Add Users' 
+2. mandatory-fields are = 'First Name' & 'Last Name'
+
+#### Account
+1. 'Add Account'
+2. mandatory-fields are = 'Account Name', Password, expiry-date and link-to-User
 
 ### Groups
 1. Create a group
