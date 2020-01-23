@@ -39,16 +39,20 @@ The 'Container Type' needs to be linked to your **Group** <p>
 **Note:** The 'Container Type' only needs to be added once for each type!
 
 1. Press 'Add a new Container Type'
-2. mandatory-fields = 'Group','Container Type Name','Container Type' and 'Columns'&'Rows'
+2. Mandatory-fields = 'Group','Container Type Name','Container Type' and 'Columns'&'Rows'
 3. For a Micronic rack: Columns=12 and Rows=8 (Total number of wells = 96)
 
 **Note:** The DNA-LAB has the settings:  'Columns=12 and Rows=8'
 
 #### 2: 'Storage Container' 
-You add a new container for each rack.
+You add a new container for each rack. <p>
+Container Name equals to the rack-id (code expressed in a number and a barcode, on the short-side)
 
 1. Press 'Add New Container'
+2. Mandatory-fields = 'Group','Container name' (Fill by order of 'Row')
+3. Mandatory-fields = link to a 'Container Type'
 
+***
 
 ***
 1. Import is done via Excel-templates
