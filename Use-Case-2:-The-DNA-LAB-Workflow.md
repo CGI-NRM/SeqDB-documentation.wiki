@@ -60,8 +60,8 @@ Container Name equals to the rack-id (code expressed in a number and a barcode, 
 
 ### Additional Configuration
 
-### To use 'Project Tag' >
-If you would like to use the 'Project Tags' then you need to create a 'Project' before importing. <p>
+### The 'Project Tag'
+If you would like to use the 'Project Tags' in the Template - then you need to create a 'Project' in SeqDB before importing. <p>
 
 ***
 
