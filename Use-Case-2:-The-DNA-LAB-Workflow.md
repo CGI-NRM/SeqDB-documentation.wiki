@@ -21,7 +21,7 @@ You **must** configure the following in SeqDB before you start importing your sa
 See : 'Administration','Groups','Storage'
 
 ### Administration -> People and Account
-Adding staff and _linking_ that staff to an account (3 types of Account: 'Admin'/'User' and 'Guest')
+Adding staff and _linking_ that person to an account (3 types of Account: 'Admin'/'User' and 'Guest')
 
 #### People
 1. press 'Add Users' 
@@ -60,8 +60,11 @@ Container Name equals to the rack-id (code expressed in a number and a barcode, 
 
 ***
 
-***
-1. Import is done via Excel-templates
+# Import
+You need the 2 Excel-templates; One for the Specimens and one for The Samples <p>
+You need to strictly adhere to the templates, otherwise the import will break
+
+1. Import of Excel-files 
 2. You always need to install 2 excel-files in a specific order
 3. First you import the specimen-file
 4. Then you import the sample-file
