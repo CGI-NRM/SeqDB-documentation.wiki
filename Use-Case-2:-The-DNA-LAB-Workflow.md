@@ -98,7 +98,7 @@ Fill in the minimum content, some fields are mandatory <p>
 # Templates
 
 ## Specimen-Template
-Using the 'Dario'-example from the DNA-lab
+Using the [Dario-example](https://github.com/CGI-NRM/SeqDB-documentation/tree/master/sample-files/tailored-templates) from the DNA-lab
 
 Mandatory-fields:
 1. Collection Code
