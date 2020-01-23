@@ -38,14 +38,14 @@ for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
 The 'Container Type' needs to be linked to your **Group** <p>
 **Note:** The 'Container Type' only needs to be added once for each type!
 
-1. Container Type: Add a new Container Type
-2. Container Type: mandatory = 'Group','Container Type Name','Container Type' and 'Columns'&'Rows'
+1. Press 'Add a new Container Type'
+2. mandatory-fields = 'Group','Container Type Name','Container Type' and 'Columns'&'Rows'
 3. For a Micronic rack: Columns=12 and Rows=8 (Total number of wells = 96)
 
 **Note:** The DNA-LAB has set up 'Columns=12 and Rows=8'
 
 #### 2: 'Storage Container' 
-
+1. Storage C
 
 
 ***
