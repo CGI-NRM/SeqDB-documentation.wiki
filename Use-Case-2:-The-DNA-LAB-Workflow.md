@@ -65,7 +65,19 @@ You need the 2 Excel-templates; One for the Specimens and one for The Samples <p
 You need to import the Specimen-file before the Sample-file <p>
 You need to strictly adhere to the templates, otherwise the import will break
 
-## Specimen-file
+## 1: Specimen-file
+Fill in the minimum content, some fields are mandatory <p>
+
 'Spreadsheet Import Page'
-1. Select Importer, Choose 'Specimen' in the drop-down list
+1. Select Importer, Choose **'Specimen'** in the drop-down list
 2. **DO-NOT-CHECK** the 'Bulk EDIT?'-radiobutton
+3. Choose your Group in the drop-down list
+4. Browse for the Spreadsheet
+5. press the 'Submit'-button
+
+## 1: Sample-file
+1. Select Importer, Choose **'Sample'** in the drop-down list
+2. No-Group is needed
+4. Browse for the Spreadsheet
+5. press the 'Submit'-button
+
