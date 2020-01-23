@@ -62,9 +62,10 @@ Container Name equals to the rack-id (code expressed in a number and a barcode, 
 
 # Import
 You need the 2 Excel-templates; One for the Specimens and one for The Samples <p>
+You need to import the Specimen-file before the Sample-file <p>
 You need to strictly adhere to the templates, otherwise the import will break
 
-1. Import of Excel-files 
-2. You always need to install 2 excel-files in a specific order
-3. First you import the specimen-file
-4. Then you import the sample-file
+## Specimen-file
+'Spreadsheet Import Page'
+1. Select Importer, Choose 'Specimen' in the drop-down list
+2. **DO-NOT-CHECK** the 'Bulk EDIT?'-radiobutton
