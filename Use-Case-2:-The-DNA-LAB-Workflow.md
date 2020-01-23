@@ -17,7 +17,8 @@ Import is done through 2 Excel-files
 
 ## Pre-requirements (Configurations) - before starting import 
 
-You **must** configure the following in SeqDB before you start importing your samples.
+You **must** configure the following in SeqDB before you start importing your samples. <p>
+See : 'Administration','Groups','Storage'
 
 ### Administration -> People and Account
 Adding staff and _linking_ that staff to an account (3 types of Account: 'Admin'/'User' and 'Guest')
