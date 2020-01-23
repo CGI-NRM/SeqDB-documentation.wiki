@@ -32,7 +32,7 @@ for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
 
 ### Storage
 
-First you create the 'Container Type', if you do not have any,  and the you add the 'Storage Container'
+**First** you create the 'Container Type',if you do not have any, **and then** you add the 'Storage Container'
 
 #### 'Storage Container Type'
 The 'Container Type' needs to be linked to your **Group** <p>
