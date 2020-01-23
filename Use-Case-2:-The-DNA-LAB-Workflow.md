@@ -8,6 +8,9 @@
 
 ***
 
+# Constraints
+1. You need to have an Account to be able to use the system.
+2. The system can only be used inside the NRM-network.
 
 # Step-by-Step on how to Import to SeqDB
 Import is done through 2 Excel-files
