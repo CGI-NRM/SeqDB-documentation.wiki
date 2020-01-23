@@ -101,18 +101,21 @@ Fill in the minimum content, some fields are mandatory <p>
 Using the [Dario-example](https://github.com/CGI-NRM/SeqDB-documentation/tree/master/sample-files/tailored-templates) from the DNA-lab
 
 Mandatory-fields:
-1. Collection Code
-2. Specimen ID (a unique identifier, only 'Integers' are allowed)
-3. Sub ID (an identifier, alphanumeric characters are allowed)
-4. Other IDs
-5. Genus and Species
-6. Permanent collection (Used by the DNA-Lab to link to a voucher-ID)
+1. (A) 'Collection Code'
+2. (B) 'Specimen ID' (a unique identifier, only 'Integers' are allowed - for linking to the Sample-file)
+3. (C) 'Sub ID' (an identifier, alphanumeric characters are allowed - for linking to the Sample-file)
+4. (D) 'Other IDs'
+5. (E) 'Genus' 
+6. (F) 'Species'
+7. (G) 'Permanent collection' (Used by the DNA-Lab to link to the voucher-ID)
+8. (H) **ONLY-IF-USED, NON-Mandatory** : 'Project Tags'
 
 ## Sample-Template
 This file contains the rack-ID and the vile position within the rack. <p>
 The information about the rack : 'Container Name', 'Tube Id' and Position is resulting from the scanner. <p>
 Rest of the data is linkage-information, for linking to the specimen-file.
 
+Mandatory-fields:
 1. (A) 'Sample _Group_ Name' (which equals to 'Group')
 2. (B) 'Sample Name'
 3. (C) 'Version' (set to 'auto')
@@ -122,8 +125,9 @@ Rest of the data is linkage-information, for linking to the specimen-file.
 7. (G) **NOTE:** 'Specimen or Mixed Specimen Identifier (links to 'Specimen ID' in the Specimen-file)
 8. (H) **NOTE:** 'Sub ID' (links to 'Sub ID' in the Specimen-file)
 10. (I) 'Container _Group_ Name'
-11. (J) 'Container Name' (the identifier of the container)
-12. (K) 'Tube 
+11. (J) 'Container Name' (the identifier of the container - from the scanner csv-file)
+12. (K) 'Tube ID' (the identifier - from the scanner csv-file)
 13. (L) 'Position' (position in the rack; Syntax ex. 'A1' -> ranging from A1 to H12)
-13. (
+13. (M) **ONLY-IF-USED, NON-Mandatory** : 'Project Tags'
+14: (N) 'Specimen Replicate Version'  (Set To 'A')
 
