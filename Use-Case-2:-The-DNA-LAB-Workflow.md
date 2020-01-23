@@ -29,12 +29,18 @@ Adding staff and _linking_ that person to an account (3 types of Account: 'Admin
 
 #### Account
 1. 'Add Account'
-2. mandatory-fields are = 'Account Name', Password, expiry-date and link-to-User
+2. mandatory-fields are = 'Account Name', Password and expiry-date and link-to-User
 
 ### Groups
 1. Create a group
 
 for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
+
+### 'Specimen Collection'
+1. 'Add new Specimen Collection'
+2. mandatory-fields are = Group and 'Collection Code'
+
+For instance: the DNA-LAB has 'NRM-BOT' for the Botany-institution and 'NRM-ZOO' for the Zoology-institution
 
 ### Storage
 
@@ -88,3 +94,11 @@ Fill in the minimum content, some fields are mandatory <p>
 4. Browse for the Spreadsheet
 5. press the 'Submit'-button
 
+***
+# Templates
+
+## Specimen-Template
+Mandatory-fields:
+1. Collection Code
+
+## Sample-Template
