@@ -16,6 +16,7 @@
 Import is done through 2 Excel-files
 
 ## Pre-requirements that have to be met before you import 
+
 You **must** configure the following in SeqDB before you start importing your samples.
 
 ### Administration -> People and Account
@@ -31,7 +32,17 @@ for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
 
 ### Storage
 
+First you create the 'Container Type', if you do not have any,  and the you add the 'Storage Container'
 
+#### 'Storage Container Type'
+The 'Container Type' needs to be linked to your **Group** <p>
+**Note:** The 'Container Type' only needs to be added once for each type!
+
+1. Container Type: Add a new Container Type
+2. Container Type: mandatory = 'Group','Container Type Name','Container Type' and 'Columns'&'Rows'
+3. For a Micronic rack: Columns=12 and Rows=8 (Total number of wells = 96)
+
+***
 1. Import is done via Excel-templates
 2. You always need to install 2 excel-files in a specific order
 3. First you import the specimen-file
