@@ -31,7 +31,7 @@ Adding staff and _linking_ that person to an account (3 types of Account: 'Admin
 1. 'Add Account'
 2. mandatory-fields are = 'Account Name', Password and expiry-date and link-to-User
 
-### Groups
+###  Groups
 1. Create a group
 
 for instance: the Labb has 'DNA-LAB' and CGI has 'DNA-CGI'
