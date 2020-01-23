@@ -102,8 +102,8 @@ Using the [Dario-example](https://github.com/CGI-NRM/SeqDB-documentation/tree/ma
 
 Mandatory-fields:
 1. (A) 'Collection Code'
-2. (B) 'Specimen ID' (a unique identifier, only 'Integers' are allowed - for linking to the Sample-file)
-3. (C) 'Sub ID' (an identifier, alphanumeric characters are allowed - for linking to the Sample-file)
+2. (B) **NOTE:** 'Specimen ID' (a unique identifier, only 'Integers' are allowed - for linking to the Sample-file)
+3. (C) **NOTE:** 'Sub ID' (an identifier, alphanumeric characters are allowed - for linking to the Sample-file)
 4. (D) 'Other IDs'
 5. (E) 'Genus' 
 6. (F) 'Species'
