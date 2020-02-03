@@ -1,3 +1,5 @@
+# postgres:9.6 (2020-02-03)
+
 # Case-1 : Drop the database before importing.
 
 1. root@f8d079b388c2:/tmp# `psql -U postgres`
