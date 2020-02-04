@@ -31,7 +31,7 @@ Common setting for both CGI and the DNA-LAB
 ***
 ## Public UI.
 
-- **[[Notes on the PublicUI]]** SeqDB Portal
+- **[[2020 [Tech] seqpublic code, bitbucket]]** SeqDB Portal
 
 
 ***
