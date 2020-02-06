@@ -72,7 +72,7 @@ inner join specimens t3 on t2.specimenid=t3.specimenid
 inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 ```
 
-# SELECT * FROM seqdb.vw_public_2;
+## SELECT * FROM seqdb.vw_public_2;
 
 ```
 otherids         |     genus      |    species     | commonname | identificationid | restricted |  sex  |       city       | region |        province         | country | decimallatitude | decimall
@@ -88,3 +88,5 @@ ongitude
  NRM-CGI-011455|BI406640 | Ursus          | arctos         |            |                4 |            | Hane  | Kramfors         |        | Västernorrland          |         |         63.0939 |         
  18.0959
 ```
+
+##  SELECT * from seqdb.vw_public_2 where species='arctos';
