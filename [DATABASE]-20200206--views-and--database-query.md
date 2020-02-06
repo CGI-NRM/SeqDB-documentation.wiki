@@ -90,3 +90,10 @@ ongitude
 ```
 
 ##  SELECT * from seqdb.vw_public_2 where species='arctos';
+
+
+***
+
+# COPY table to CSV-file
+ COPY (SELECT * from vw_public_2 ) TO '/tmp/vw_public_db.csv' DELIMITER ',' CSV HEADER;
+
