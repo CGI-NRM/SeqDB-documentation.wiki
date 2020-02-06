@@ -35,7 +35,7 @@ Common setting for both CGI and the DNA-LAB
 
 ***
 ### Public-UI , database and relations.
-- **[[[DATABASE] 2020 02 06 ; views and database query]]** DB-simplified, How to create views
+- **[[ [DATABASE] 20200206 -views and  database query ]]** DB-simplified, How to create views
 
 ***
 ## Questions from the teams
