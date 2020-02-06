@@ -23,6 +23,7 @@ inner join identifications t2 on t1.taxonomyid=t2.taxonomyid
 inner join specimens t3 on t2.specimenid=t3.specimenid 
 inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 `
+<p> 
 Ska bli 1353 rader
 
 ```
@@ -44,3 +45,8 @@ inner join specimens t3 on t2.specimenid=t3.specimenid
 inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 ```
 
+## Select
+`select count(*) from vw_public;` 
+
+<p> 
+Ska bli 1353 rader
