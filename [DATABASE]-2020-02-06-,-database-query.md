@@ -71,3 +71,20 @@ inner join identifications t2 on t1.taxonomyid=t2.taxonomyid
 inner join specimens t3 on t2.specimenid=t3.specimenid 
 inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 ```
+
+# SELECT * FROM seqdb.vw_public_2;
+
+```
+otherids         |     genus      |    species     | commonname | identificationid | restricted |  sex  |       city       | region |        province         | country | decimallatitude | decimall
+ongitude 
+-------------------------+----------------+----------------+------------+------------------+------------+-------+------------------+--------+-------------------------+---------+-----------------+---------
+---------
+ NRM-CGI-011453|BI406491 | Ursus          | arctos         |            |                1 |            | Hona  | Örnsköldsvik     |        | Västernorrland          |         |         63.9055 |         
+ 18.1664
+ NRM-CGI-011456|BI406568 | Ursus          | arctos         |            |                2 |            | Hona  | Örnsköldsvik     |        | Västernorrland          |         |         63.5202 |         
+ 17.3283
+ NRM-CGI-011454|BI666666 | Ursus          | arctos         |            |                3 |            | Hane  | Örnsköldsvik     |        | Västernorrland          |         |         63.4424 |         
+ 18.9939
+ NRM-CGI-011455|BI406640 | Ursus          | arctos         |            |                4 |            | Hane  | Kramfors         |        | Västernorrland          |         |         63.0939 |         
+ 18.0959
+```
