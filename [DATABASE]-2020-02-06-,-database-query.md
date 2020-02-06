@@ -32,3 +32,15 @@ Ska bli 1353 rader
  NRM-CGI-011456|BI406568 | Ursus          | arctos         |                2 | Hona  | Örnsköldsvik     |        | Västernorrland          |         |         63.5202 |          17.3283
 
 ```
+
+***
+# Creata a view
+
+```
+CREATE view vw_public AS SELECT t3.otherids, t1.genus, t1.species, t2.identificationid, t3.sex,t4.city,t4.region,t4.province,t4.country,t4.decimallatitude,t4.decimallongitude
+FROM taxonomys t1 
+inner join identifications t2 on t1.taxonomyid=t2.taxonomyid 
+inner join specimens t3 on t2.specimenid=t3.specimenid 
+inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
+```
+
