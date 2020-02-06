@@ -35,7 +35,7 @@ Ska bli 1353 rader
 ```
 
 ***
-# Creata a view
+# CREATE a view
 
 ```
 CREATE view vw_public AS SELECT t3.otherids, t1.genus, t1.species, t2.identificationid, t3.sex,t4.city,t4.region,t4.province,t4.country,t4.decimallatitude,t4.decimallongitude
@@ -45,8 +45,19 @@ inner join specimens t3 on t2.specimenid=t3.specimenid
 inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 ```
 
-## Select
+## SELECT from view
 `select count(*) from vw_public;` 
 
 <p> 
-Ska bli 1353 rader
+Ska bli 1353 poster
+
+## SELECT from view with condition
+
+`select * from vw_public where species='arctos';`
+
+`select count(*) from vw_public where species='arctos';`
+
+<p> 
+Ska bli 480 poster
+
+
