@@ -4,7 +4,7 @@
 
 1. root@f8d079b388c2:/tmp# `psql -U postgres`
 2. postgres=# `drop database seqdb_prod;`
-3. postgres=# `create datbase seqdb_prod;`
+3. postgres=# `create database seqdb_prod;`
 4. postgres=# `\q`
 5. root@f8d079b388c2:/tmp# `psql -U postgres seqdb_prod < seqdb_prod_2019-11-20.sql | tee 20191121.log`
 6. root@f8d079b388c2:/tmp# `psql seqdb_prod -U postgres`
