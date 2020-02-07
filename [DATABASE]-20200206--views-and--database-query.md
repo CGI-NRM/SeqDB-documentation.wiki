@@ -6,7 +6,7 @@ and ta.taxonomyid=i.taxonomyid;
 `
 
 ```
-     genus      |    species     |        province         |       city       | decimallatitude | decimallongitude |        otherids         |  sex  
+genus      |    species     |        province         |       city       | decimallatitude | decimallongitude |        otherids         |  sex  
 ----------------+----------------+-------------------------+------------------+-----------------+------------------+-------------------------+-------
  Ursus          | arctos         | Västernorrland          | Örnsköldsvik     |         63.9055 |          18.1664 | NRM-CGI-011453|BI406491 | Hona
  Ursus          | arctos         | Västernorrland          | Örnsköldsvik     |         63.9055 |          18.1664 | NRM-CGI-011453|BI406491 | Hona
