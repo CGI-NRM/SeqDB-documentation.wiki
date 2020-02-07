@@ -3,7 +3,8 @@
 SELECT * from vw_public3 where species='arctos'; <p>
 ger 480 poster.
 
-1. start with COPY (SELECT * from vw_public3 where species='arctos') TO '/tmp/vw_public_.csv' DELIMITER ',' CSV HEADER;
+1. start with 
+2. COPY (SELECT * from vw_public3 where species='arctos') TO '/tmp/vw_public_arctos.csv' DELIMITER ',' CSV HEADER;
 
 ```
 install.packages("leaflet")
