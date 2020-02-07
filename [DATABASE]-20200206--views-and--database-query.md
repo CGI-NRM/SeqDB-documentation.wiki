@@ -111,3 +111,16 @@ inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 ## select count(*) from vw_public3;
 1352
 
+## select * from vw_public3;
+
+
+```
+otherids         |     genus      |    species     | commonname | identificationid | restricted |  sex  | year | month | day |       city       | region |        province         | country | decim
+allatitude | decimallongitude 
+-------------------------+----------------+----------------+------------+------------------+------------+-------+------+-------+-----+------------------+--------+-------------------------+---------+------
+-----------+------------------
+ NRM-CGI-011453|BI406491 | Ursus          | arctos         |            |                1 |            | Hona  | 2017 | 8     | 21  | Örnsköldsvik     |        | Västernorrland          |         |      
+   63.9055 |          18.1664
+ NRM-CGI-011456|BI406568 | Ursus          | arctos         |            |                2 |            | Hona  | 2017 | 8     | 27  | Örnsköldsvik     |        | Västernorrland          |         |      
+   63.5202 |          17.3283
+```
