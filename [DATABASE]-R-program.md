@@ -38,3 +38,7 @@ m %>% addCircles(~decimallongitude, ~decimallatitude, popup=ct0$type, weight = 3
   addLegend("bottomright", colors= "#ffa500", labels="NRM-CGI", title="bears")
 
 ```
+
+# Referenser
+1. https://www.tychobra.com/posts/2020-01-29-shiny-crud-traditional/
+1. Tror att det basta for sql med R ar https://github.com/r-dbi/odbc 
