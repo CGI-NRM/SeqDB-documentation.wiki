@@ -97,3 +97,17 @@ ongitude
 # COPY table to CSV-file
  COPY (SELECT * from vw_public_2 ) TO '/tmp/vw_public_db.csv' DELIMITER ',' CSV HEADER;
 
+*** 
+# CREATE VIEW vw_public3 (with year+month+day)
+
+```
+CREATE view vw_public3 AS  SELECT t3.otherids, t1.genus, t1.species, t1.commonname, t2.identificationid,t3.restricted, t3.sex,t4.year,t4.month,t4.day, t4.city,t4.region,t4.province,t4.country,t4.decimallatitude,t4.decimallongitude
+FROM taxonomys t1 
+inner join identifications t2 on t1.taxonomyid=t2.taxonomyid 
+inner join specimens t3 on t2.specimenid=t3.specimenid 
+inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
+```
+
+## select count(*) from vw_public3;
+1352
+
