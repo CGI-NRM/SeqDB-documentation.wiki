@@ -4,7 +4,8 @@ SELECT * from vw_public3 where species='arctos'; <p>
 ger 480 poster.
 
 1. start with 
-2. COPY (SELECT * from vw_public3 where species='arctos') TO '/tmp/vw_public_arctos.csv' DELIMITER ',' CSV HEADER;
+2. `COPY (SELECT * from vw_public3 where species='arctos') TO '/tmp/vw_public_arctos.csv' DELIMITER ',' CSV HEADER;`
+3. or -> `COPY (SELECT * from vw_public3 where species='arctos' and decimallatitude > 0  and decimallongitude > 0) TO '/tmp/vw_public_arctos_cleaned.csv' DELIMITER ',' CSV HEADER;` 
 
 ```
 install.packages("leaflet")
