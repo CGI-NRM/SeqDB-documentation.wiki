@@ -124,3 +124,30 @@ allatitude | decimallongitude
  NRM-CGI-011456|BI406568 | Ursus          | arctos         |            |                2 |            | Hona  | 2017 | 8     | 27  | Örnsköldsvik     |        | Västernorrland          |         |      
    63.5202 |          17.3283
 ```
+
+# Frågor 2020-02-10
+Tabeller och views. 
+
+1. [ ] kan man ändra namn exempelvis i vw_public3 från 'city' till 'kommun' ?
+2. [ ] kan man spara 'year,month,city' till en 'datum'-kolumn med typen 'date'.
+3. [ ] kan man utnyttja den 'spatial funktionalitet' som postgres 9.x ska ha (utan att installera postgis).
+4. [ ] möjlighet att använda json-tabell i postgres 9.x ?
+
+## för CGI 
+1. [ ] plocka ut platta (rack-id) med felaktiga koordinater. 
+2. [ ] Möjlighet att radera hela den plattan
+3. [ ] utveckla 'vyn' och hämta ut 'genotypes' alleler
+
+### genotypes och alleler.
+
+```
+psql -U postgres seqdb_prod
+SET search_path TO seqdb;
+
+seqdb_prod=# select * from alleles;
+  id  |     locus      | number |      size      | value | genotypeid 
+------+----------------+--------+----------------+-------+------------
+
+
+
+```
