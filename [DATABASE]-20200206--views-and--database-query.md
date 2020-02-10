@@ -144,10 +144,8 @@ Tabeller och views.
 psql -U postgres seqdb_prod
 SET search_path TO seqdb;
 
-seqdb_prod=# select * from alleles;
-  id  |     locus      | number |      size      | value | genotypeid 
-------+----------------+--------+----------------+-------+------------
-
-
+select t3.name,t3.tubeid, t1.locus,t1.size 
+from alleles t1 inner join genotypes t2 on t1.genotypeid = t2.genotypeid 
+inner join samples t3 on t2.sampleid=t3.sampleid;
 
 ```
