@@ -95,7 +95,9 @@ ongitude
 ***
 
 # COPY table to CSV-file
+```
  COPY (SELECT * from vw_public_2 ) TO '/tmp/vw_public_db.csv' DELIMITER ',' CSV HEADER;
+```
 
 *** 
 # CREATE VIEW vw_public3 (with year+month+day)
@@ -176,6 +178,13 @@ Tabeller och views.
 1. [ ] plocka ut platta (rack-id) med felaktiga koordinater. 
 2. [ ] Möjlighet att radera hela den plattan
 3. [ ] utveckla 'vyn' och hämta ut 'genotypes' alleler
+4. [ ] möjligt att köra 'COPY' till json-fil ?
+
+Det är möjligt att kopiera till CSV-fil, är det möjligt att kopiera till json-fil? <p>
+ COPY table to CSV-file
+```
+ COPY (SELECT * from vw_public_2 ) TO '/tmp/vw_public_db.csv' DELIMITER ',' CSV HEADER;
+```
 
 ### genotypes och alleler.
 
