@@ -149,11 +149,8 @@ inner join samples t3 on t2.sampleid=t3.sampleid;
 
 CREATE view vw_combination AS  select distinct p.otherids,p.genus,p.species, p.decimallatitude,p.decimallongitude, g.tubeid
 from vw_public4 p, vw_genotypes g where p.specimenid=g.specimenid;
-
-
-select * from vw_combination ;
 ```
-
+### select * from vw_combination ; 
 ```
 seqdb_prod=# select  rack.containernumber, comb.tubeid, comb.otherids,comb.genus,comb.species,comb.decimallatitude,comb.decimallongitude 
 seqdb_prod-# from vw_combination comb, vw_containernumber rack
