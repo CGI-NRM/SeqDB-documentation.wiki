@@ -124,6 +124,48 @@ allatitude | decimallongitude
  NRM-CGI-011456|BI406568 | Ursus          | arctos         |            |                2 |            | Hona  | 2017 | 8     | 27  | Örnsköldsvik     |        | Västernorrland          |         |      
    63.5202 |          17.3283
 ```
+# Combo-vyer
+
+## select mot combo, få ut rack och tubeid + koordinater
+
+```
+
+
+CREATE view vw_public4 AS  SELECT t3.specimenid, t3.otherids, t1.genus, t1.species, t1.commonname, t2.identificationid,t3.restricted, t3.sex,t4.year,t4.month,t4.day, t4.city,t4.region,t4.province,t4.country,t4.decimallatitude,t4.decimallongitude
+FROM taxonomys t1 
+inner join identifications t2 on t1.taxonomyid=t2.taxonomyid 
+inner join specimens t3 on t2.specimenid=t3.specimenid 
+inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
+
+
+
+
+CREATE view vw_genotypes AS  SELECT  t3.name,t3.tubeid, t1.locus,t1.size, t2.specimenid
+from alleles t1 inner join genotypes t2 on t1.genotypeid = t2.genotypeid 
+inner join samples t3 on t2.sampleid=t3.sampleid;
+
+
+
+
+CREATE view vw_combination AS  select distinct p.otherids,p.genus,p.species, p.decimallatitude,p.decimallongitude, g.tubeid
+from vw_public4 p, vw_genotypes g where p.specimenid=g.specimenid;
+
+
+select * from vw_combination ;
+```
+
+```
+seqdb_prod=# select  rack.containernumber, comb.tubeid, comb.otherids,comb.genus,comb.species,comb.decimallatitude,comb.decimallongitude 
+seqdb_prod-# from vw_combination comb, vw_containernumber rack
+seqdb_prod-# where comb.tubeid = rack.tubeid order by rack.containernumber;
+ containernumber |   tubeid   |        otherids         | genus | species | decimallatitude | decimallongitude 
+-----------------+------------+-------------------------+-------+---------+-----------------+------------------
+ 3000142572      | 4025802905 | NRM-CGI-009417|BI407297 | Ursus | arctos  |                 |          12.7468
+ 3000142572      | 4025802855 | NRM-CGI-009866|BI408953 | Ursus | arctos  |                 |          14.7388
+
+```
+
+
 
 # Frågor 2020-02-10
 Tabeller och views. 
