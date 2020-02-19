@@ -163,7 +163,15 @@ seqdb_prod-# where comb.tubeid = rack.tubeid order by rack.containernumber;
  3000142572      | 4025802855 | NRM-CGI-009866|BI408953 | Ursus | arctos  |                 |          14.7388
 
 ```
+### new view, collectoninfos -> collectioninfoid
+```
+CREATE view vw_public200219 AS  SELECT t3.otherids, t1.genus, t1.species, t1.commonname, t2.identificationid,t3.restricted, t3.sex,t4.collectioninfoid,t4.year,t4.month,t4.day, t4.city,t4.region,t4.province,t4.country,t4.decimallatitude,t4.decimallongitude
+FROM taxonomys t1 
+inner join identifications t2 on t1.taxonomyid=t2.taxonomyid 
+inner join specimens t3 on t2.specimenid=t3.specimenid 
+inner join collectioninfos t4 on t3.collectioninfoid=t4.collectioninfoid;
 
+```
 
 
 # Frågor 2020-02-10
@@ -197,3 +205,4 @@ from alleles t1 inner join genotypes t2 on t1.genotypeid = t2.genotypeid
 inner join samples t3 on t2.sampleid=t3.sampleid;
 
 ```
+
