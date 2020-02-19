@@ -8,10 +8,11 @@ Bläddrar till sidan 2 :-> Error-500
 -> https://seqpublic-lab.nrm.se/?filter[species]=arctos&page[number]=2
 
 # Plattor som saknar
-platta som saknar en decimallatitude:
+
+## platta som saknar en decimallatitude:
 3000142572
 
-platta som saknar både decimallatitude och decimallongitude
+## platta som saknar både decimallatitude och decimallongitude
 3000142650
 
 
