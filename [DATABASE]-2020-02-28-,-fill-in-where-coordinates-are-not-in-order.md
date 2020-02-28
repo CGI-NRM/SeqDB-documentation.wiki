@@ -97,7 +97,7 @@ update collectioninfos set decimallatitude=61.015620123256 where collectioninfoi
 update collectioninfos set decimallatitude=61.5643511779647 where collectioninfoid= 1161;
 update collectioninfos set decimallatitude=62.0458753409561 where collectioninfoid= 1162;
 update collectioninfos set decimallatitude=61.7174773748609 where collectioninfoid= 1163;
-update collectioninfos set decimallatitude=61.2219181404027 where collectioninfoid= 1164
+update collectioninfos set decimallatitude=61.2219181404027 where collectioninfoid= 1164;
 
 ## both are broken, lat and long
 
@@ -196,4 +196,9 @@ update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 whe
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1257;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1258;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1259;
-update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1260
+update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1260;
+
+## select *
+
+1. select * from vw_combinew1 order by tubeid;
+2. select count(*) from vw_combinew1; // 480
