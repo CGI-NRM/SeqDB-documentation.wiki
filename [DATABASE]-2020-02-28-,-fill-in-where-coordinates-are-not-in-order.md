@@ -2,6 +2,7 @@
 
 ##  Where latitude is broken (longitude was inserted)
 
+```
 update collectioninfos set decimallatitude=60.7849336298687 where collectioninfoid= 1069;
 update collectioninfos set decimallatitude=61.4372075395225 where collectioninfoid= 1070;
 update collectioninfos set decimallatitude=60.4077784505899 where collectioninfoid= 1071;
@@ -98,9 +99,11 @@ update collectioninfos set decimallatitude=61.5643511779647 where collectioninfo
 update collectioninfos set decimallatitude=62.0458753409561 where collectioninfoid= 1162;
 update collectioninfos set decimallatitude=61.7174773748609 where collectioninfoid= 1163;
 update collectioninfos set decimallatitude=61.2219181404027 where collectioninfoid= 1164;
+```
 
 ## both are broken, lat and long
 
+```
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1165;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1166;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1167;
@@ -197,6 +200,7 @@ update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 whe
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1258;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1259;
 update collectioninfos set decimallatitude=57.6348, decimallongitude=18.2948 where collectioninfoid=1260;
+```
 
 ## select *
 
