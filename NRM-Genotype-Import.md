@@ -36,6 +36,6 @@
 5. The excel-sheet contains 96 records
 6. **If the import is successful** → You should get the feedback `96 records imported successfully`
 
-#SEQPUBLIC (Check the public UI)
+# SEQPUBLIC (Check the public UI)
 
 https://seqpublic-beta.dina-web.net/
