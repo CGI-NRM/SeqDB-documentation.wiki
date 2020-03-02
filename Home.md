@@ -6,7 +6,7 @@
 ## CGI
 - **[[An Introduction to CGI]]**
 - **[[Use Case: The CGI Workflow]]** - Workflow for CGI
-- **[[[CGI] NRM Genotype Import, testing the public UI]]** - troubleshooting public ui(2020-02-03)
+- **[[ [CGI] NRM Genotype Import, testing the public UI]]** - troubleshooting public ui(2020-02-03)
 
 ## DNA-LAB
 - **[[An Introduction to the DNA-LAB]]**
