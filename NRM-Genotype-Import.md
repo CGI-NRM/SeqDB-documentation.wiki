@@ -36,6 +36,9 @@
 5. The excel-sheet contains 96 records
 6. **If the import is successful** → You should get the feedback `96 records imported successfully`
 
-# SEQPUBLIC (Check the public UI)
+# SEQPUBLIC ; Check if all is ok after import of '3000142931' 
 
-https://seqpublic-beta.dina-web.net/
+*  https://seqpublic-beta.dina-web.net/
+*  docker-compose -f docker-compose.tools.yml up 
+
+1. search 'arctos'
