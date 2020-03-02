@@ -1,7 +1,6 @@
 # NRM-Genotype step-by-step 
 
-## History:
-### version 3.32 , 2020-03-02
+## version 3.37 , 2020-03-02
 
 https://seqdb.nrm.se 
 - Only accessible from within NRM-firewall
@@ -15,8 +14,8 @@ https://seqdb.nrm.se
 
 
 ## Before importing the Excel-sheet to SeqDB
-* You need to creat a Group : Here 'NRM-CGI' (with {read,write,delete,create})
-* You need to have the rack-id of your rack (scanner)
+* You need to create a Group : Here 'NRM-CGI' (with {read,write,delete,create})
+* You need to have the rack-id of your rack : Here '3000142931'
 * check that the Genus species does not contain Swedish character such as;  'Ä' / 'Å' or 'Ö'  
 
 1. Log into the SeqDB application
