@@ -14,19 +14,20 @@ https://seqdb.nrm.se
 
 
 ## Before importing the Excel-sheet to SeqDB
-* You need to create a Group : Here 'NRM-CGI' (with {read,write,delete,create})
+* You need to create a Group : Here '**NRM-CGI**' (with {read,write,delete,create})
 * You need to have the rack-id of your rack : Here '3000142931'
-* check that the Genus species does not contain Swedish character such as;  'Ä' / 'Å' or 'Ö'  
+* Verify:  that the Genus species does not contain Swedish character such as;  'Ä' / 'Å' or 'Ö'  
 
 1. Log into the SeqDB application
-2. Landing Page → 'Storage'/'Storage Container Types ' [ver. 3.32] 
-   * 2.1 'Add New Container Type ' → select group , 'Type Name'&'Type ' + 'Columns'&'Rows '
+2. Landing Page → 'Storage'/'Storage Container Types'
+   * 2.1 'Add New Container Type ' → select group ('**NRM-CGI**') , 'Type Name'&'Type ' + 'Columns'&'Rows'(12&8)
+   * 2.2 resulting plate Rows=A-H, Columns=1-12
 3. Landing Page → Storage/ 'Storage Containers '
-   * 3.1 ‘Add New Container ’ (96wells) 
-   * 3.2 ‘Select Options ’  → select the appropriate group , i.e ' NRM-CGI '
-   * 3.3 'Container Name ' = ‘rack-id ’ (should be the same as the micronic-id , i.e. '3000142742')
-   * 3.4 'Select a Container Type ' , see the previous step - use one of the containers that you have created.
-   * 3.5 if appropriate choose a 'Storage Unit ' (2019-08-22: not using this attribute) 
+   * 3.1 ‘Add New Container’ (96wells) 
+   * 3.2 ‘Select Options’  → select the appropriate group : Here 'NRM-CGI'
+   * 3.3 'Container Name' = ‘rack-id ’ (should be the same as the micronic-id , i.e. '3000142931') - Row
+   * 3.4 'Select a Container Type  , see the previous step - use one of the containers that you have created.
+   * 3.5  NOT NOW: if appropriate choose a 'Storage Unit'  
 
 ## Import the Excel Sheet
 1. Landing Page → choose: Import / ’Spreadsheet Import Page’
