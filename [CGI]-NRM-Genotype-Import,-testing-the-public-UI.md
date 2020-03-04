@@ -36,7 +36,18 @@
 5. The excel-sheet contains 96 records
 6. **If the import is successful** → You should get the feedback `96 records imported successfully`
 
-# SEQPUBLIC ; Check if all is ok after import of '3000142931' 
+# SEQPUBLIC ; Check if all is ok after import 
+Done in test (Digital Ocean) Only CGI import.
+
+## of '3000142931'  
+
+*  https://seqpublic-beta.dina-web.net/
+*  docker-compose -f docker-compose.tools.yml up 
+
+1. search 'arctos'
+2. works (observer, no paging is available because there are only 96 viles.
+
+## of '3000142742' 
 
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
