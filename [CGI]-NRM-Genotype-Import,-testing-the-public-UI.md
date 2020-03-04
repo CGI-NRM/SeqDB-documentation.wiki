@@ -39,7 +39,6 @@
 # SEQPUBLIC ; Check if all is ok after import 
 Testing is on the test-machine (Digital Ocean) Only CGI import.
 
-* Ingimar-Admin 
 
 ## of '3000142931'  
 
@@ -66,4 +65,4 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 1. search 'arctos'
 2. first page (1 to 100) ; 
-3. press 'a', page -> 2 -> `Error: request failed with status code 500`
+3. press '2', page -> 2 -> `Error: request failed with status code 500`
