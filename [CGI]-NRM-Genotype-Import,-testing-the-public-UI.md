@@ -45,6 +45,8 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 * add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 * Imports works
+* now 96 records in the db
+
 
 *  check the public UI
 *  https://seqpublic-beta.dina-web.net/
@@ -57,6 +59,7 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 * add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 * Imports works
+* now 192 records in the db
 
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
