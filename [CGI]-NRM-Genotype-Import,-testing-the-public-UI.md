@@ -1,6 +1,10 @@
 # SEQDB: NRM-Genotype step-by-step 
+Tested on the DO-Testmachine 
 
-## Test-version version 3.37-SNAPSHOT (2020-03-02)
+1. [ ] import first rack, check public-ui
+2. [ ] import second rack, check public-ui (paging) 
+
+## SEQDB version 3.37-SNAPSHOT (2020-03-02)
 
 - seqdb-beta.dina-web.net (Digital Ocean machine)
 - OBS: No predefined 'Storage Container Types' - you will have to create the 1st one (12colx8row)
@@ -36,8 +40,13 @@
 5. The excel-sheet contains 96 records
 6. **If the import is successful** → You should get the feedback `96 records imported successfully`
 
-# SEQPUBLIC ; Check if all is ok after import 
-Testing is on the test-machine (Digital Ocean) Only CGI import.
+# SEQPUBLIC version 3.35 (2020-03-02) 
+
+Check if all is ok after import 
+
+0. Clean slate, empty the test-database, stage for CGI
+1. Testing is done on the test-machine (Digital Ocean) Only CGI import.
+2. IMAGE = seqdb-public-ui:3.35 (tar-file from AAFC)
 
 
 ## of '3000142931'  
@@ -49,7 +58,6 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 *  check the public UI
 *  https://seqpublic-beta.dina-web.net/
-*  docker-compose -f docker-compose.tools.yml up 
 
 1. search 'arctos'
 2. works (observer, no paging is available because there are only 96 viles.)
@@ -61,7 +69,6 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 * now **192** records in the db
 
 *  https://seqpublic-beta.dina-web.net/
-*  docker-compose -f docker-compose.tools.yml up 
 
 1. search 'arctos'
 2. first page (1 to 100) ; 
