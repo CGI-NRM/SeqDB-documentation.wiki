@@ -59,9 +59,11 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 * add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 * Imports works
-* now 192 records in the db
+* now **192** records in the db
 
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
 
 1. search 'arctos'
+2. first page (1 to 100) ; 
+3. press 'a', page -> 2 -> `Error: request failed with status code 500`
