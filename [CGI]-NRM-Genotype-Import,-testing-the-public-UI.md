@@ -37,10 +37,15 @@
 6. **If the import is successful** → You should get the feedback `96 records imported successfully`
 
 # SEQPUBLIC ; Check if all is ok after import 
-Done in test (Digital Ocean) Only CGI import.
+Testing is on the test-machine (Digital Ocean) Only CGI import.
+
+* Ingimar-Admin 
 
 ## of '3000142931'  
 
+add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
+
+*  check the public UI
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
 
@@ -48,6 +53,8 @@ Done in test (Digital Ocean) Only CGI import.
 2. works (observer, no paging is available because there are only 96 viles.
 
 ## of '3000142742' 
+
+add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
