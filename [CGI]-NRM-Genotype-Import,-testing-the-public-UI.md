@@ -51,6 +51,8 @@ Check if all is ok after import
 
 ## of '3000142931'  
 
+[file 3000142931](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/workflow-cgi/version-3.35/4.done/Plate_3000142931wb.xlsx)
+
 * add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 * Imports works
 * now 96 records in the db
@@ -63,6 +65,8 @@ Check if all is ok after import
 2. works (observer, no paging is available because there are only 96 viles.)
 
 ## of '3000142742' 
+
+[file 3000142742](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/workflow-cgi/version-3.35/4.done/Plate_3000142742.xlsx)
 
 * add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
 * Imports works
