@@ -43,18 +43,20 @@ Testing is on the test-machine (Digital Ocean) Only CGI import.
 
 ## of '3000142931'  
 
-add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
+* add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
+* Imports works
 
 *  check the public UI
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
 
 1. search 'arctos'
-2. works (observer, no paging is available because there are only 96 viles.
+2. works (observer, no paging is available because there are only 96 viles.)
 
 ## of '3000142742' 
 
-add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
+* add the rack to seqdb (https://seqdb-beta.dina-web.net/login.jsp)
+* Imports works
 
 *  https://seqpublic-beta.dina-web.net/
 *  docker-compose -f docker-compose.tools.yml up 
